@@ -17,16 +17,16 @@ const navigation = {
     { name: "Contact", href: "/contact" },
   ],
   social: [
-    { name: "Facebook", href: "#", icon: Facebook },
-    { name: "Twitter", href: "#", icon: Twitter },
-    { name: "Instagram", href: "#", icon: Instagram },
-    { name: "LinkedIn", href: "#", icon: Linkedin },
+    { name: "Facebook", href: "https://www.facebook.com/exista.digital", icon: Facebook },
+    // { name: "Twitter", href: "#", icon: Twitter },
+    // { name: "Instagram", href: "#", icon: Instagram },
+    { name: "LinkedIn", href: "https://www.linkedin.com/company/exista-digital/", icon: Linkedin },
   ],
 }
 
 export function Footer() {
   return (
-    <footer className="bg-foreground">
+    <footer className="bg-foreground pt-10 md:pt-0">
       <div className="mx-auto max-w-7xl px-6 py-16 lg:px-8">
         <div className="grid grid-cols-1 gap-12 lg:grid-cols-4">
           {/* Brand */}

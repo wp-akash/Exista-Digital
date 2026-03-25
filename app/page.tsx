@@ -6,6 +6,7 @@ import { ServicesPreview } from "@/components/sections/services-preview"
 import { ProcessSection } from "@/components/sections/process"
 import { TestimonialsSection } from "@/components/sections/testimonials"
 import { CTASection } from "@/components/sections/cta"
+import { ServicesFAQ } from "@/components/services/services-faq"
 
 export default function HomePage() {
   return (
@@ -17,6 +18,7 @@ export default function HomePage() {
         <ServicesPreview />
         <ProcessSection />
         <TestimonialsSection />
+        <ServicesFAQ/>
         <CTASection />
       </main>
       <Footer />
