@@ -59,7 +59,7 @@ export function HeroSection() {
         >
           <Button asChild size="lg" className="bg-primary text-primary-foreground hover:bg-primary/90 px-8 h-12 shadow-lg shadow-primary/25">
             <Link href="/contact">
-              Get Started
+              Let Build Your Brand
               <ArrowRight className="ml-2 h-4 w-4" />
             </Link>
           </Button>
@@ -79,10 +79,10 @@ export function HeroSection() {
           className="mt-20 grid grid-cols-2 md:grid-cols-4 gap-8 p-8 rounded-2xl bg-card card-shadow border border-border"
         >
           {[
-            { value: "500+", label: "Projects Completed" },
-            { value: "150+", label: "Happy Clients" },
-            { value: "50+", label: "Team Experts" },
-            { value: "10+", label: "Years Experience" },
+            { value: "110+", label: "Projects Completed" },
+            { value: "100+", label: "Happy Clients" },
+            { value: "10+", label: "Team Experts" },
+            { value: "5+", label: "Years Experience" },
           ].map((stat) => (
             <div key={stat.label} className="text-center">
               <div className="text-3xl md:text-4xl font-bold text-primary">{stat.value}</div>

@@ -95,7 +95,7 @@ export function Footer() {
               <li className="flex items-start gap-3">
                 <Mail className="h-5 w-5 flex-shrink-0 mt-0.5" style={{ color: '#4d8aff' }} />
                 <a href="mailto:info@existadigital.com" className="text-sm text-background/70 hover:text-background transition-colors">
-                  info@existadigital.com
+                  contact@existadigital.com
                 </a>
               </li>
               <li className="flex items-start gap-3">

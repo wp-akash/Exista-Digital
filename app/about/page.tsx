@@ -7,6 +7,8 @@ import { AboutValues } from "@/components/about/about-values"
 import { AboutTeam } from "@/components/about/about-team"
 import { AboutStats } from "@/components/about/about-stats"
 import { CTASection } from "@/components/sections/cta"
+import { Digital_world } from "@/components/about/Digital_world"
+import { TestimonialsSection } from "@/components/sections/testimonials"
 
 export const metadata: Metadata = {
   title: "About Us | Exista Digital",
@@ -20,8 +22,10 @@ export default function AboutPage() {
       <main>
         <AboutHero />
         <AboutStory />
+        <Digital_world/>
         <AboutValues />
         <AboutStats />
+        <TestimonialsSection/>
         <AboutTeam />
         <CTASection />
       </main>

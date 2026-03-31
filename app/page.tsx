@@ -7,6 +7,8 @@ import { ProcessSection } from "@/components/sections/process"
 import { TestimonialsSection } from "@/components/sections/testimonials"
 import { CTASection } from "@/components/sections/cta"
 import { ServicesFAQ } from "@/components/services/services-faq"
+import PromoVideo from "@/components/sections/PromoVideo"
+import { PortfolioClients } from "@/components/portfolio/portfolio-clients"
 
 export default function HomePage() {
   return (
@@ -14,11 +16,13 @@ export default function HomePage() {
       <Header />
       <main>
         <HeroSection />
+        <PromoVideo/>
         <FeaturesSection />
         <ServicesPreview />
         <ProcessSection />
         <TestimonialsSection />
         <ServicesFAQ/>
+        <PortfolioClients/>
         <CTASection />
       </main>
       <Footer />
