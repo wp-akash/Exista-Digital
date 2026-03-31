@@ -7,10 +7,16 @@ import { ArrowRight, Globe, Search, Share2, FileText, ShoppingCart, PenTool } fr
 
 const services = [
   {
+    icon: PenTool,
+    title: "Branding & Design",
+    description: "Create a memorable brand identity that resonates with your audience.",
+    features: ["Logo Design", "Brand Guidelines", "Visual Identity", "Print Design"],
+  },
+  {
     icon: Globe,
-    title: "Website Design & Development",
-    description: "Custom websites that are visually stunning, fast, and conversion-optimized.",
-    features: ["Responsive Design", "E-commerce", "Landing Pages", "CMS Integration"],
+    title: "Google Ads Marketing",
+    description: "Maximize your ROI with targeted Google Ads campaigns that drive traffic and conversions.",
+    features: ["Search Ads Management", "Display Ads Managemen", "Video Ads Management", "Shopping Ads Management", "Keyword & Audience Strategy","Ad Copy & Creative Development"],
   },
   {
     icon: Search,
@@ -36,12 +42,7 @@ const services = [
     description: "Drive sales and growth for your online store with proven strategies.",
     features: ["Product SEO", "PPC Campaigns", "Email Marketing", "CRO"],
   },
-  {
-    icon: PenTool,
-    title: "Branding & Design",
-    description: "Create a memorable brand identity that resonates with your audience.",
-    features: ["Logo Design", "Brand Guidelines", "Visual Identity", "Print Design"],
-  },
+  
 ]
 
 export function ServicesPreview() {

@@ -1,6 +1,7 @@
 "use client"
 
 import { motion } from "framer-motion"
+import Link from "next/link"
 
 export function AboutStory() {
   return (
@@ -13,26 +14,30 @@ export function AboutStory() {
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
           >
-            <h2 className="text-sm font-semibold text-primary uppercase tracking-wider">Our Story</h2>
+            {/* <h2 className="text-sm font-semibold text-primary uppercase tracking-wider">Our Story</h2> */}
             <p className="mt-2 text-3xl sm:text-4xl font-bold tracking-tight text-foreground">
-              Building digital success since 2021
+               Smart, Result Driven Marketing Solutions By Exista Digital.
             </p>
             <div className="mt-6 space-y-4 text-muted-foreground leading-relaxed">
               <p>
-                Exista Digital was founded with a simple mission: to help businesses of all sizes 
-                succeed in the ever-evolving digital landscape. What started as a small team of 
-                passionate marketers has grown into a full-service digital agency with a global reach.
+               <b>Diverse & Skilled Team:</b> Our team brings together varied expertise and perspectives to address all your marketing needs effectively.
               </p>
               <p>
-                Over the years, we&apos;ve had the privilege of working with hundreds of businesses across 
-                various industries, from startups to Fortune 500 companies. Our journey has been marked 
-                by continuous learning, adaptation, and a relentless focus on delivering results.
+                <b>Creative & Personalized Solutions:</b> Every strategy is tailored to your business goals, ensuring relevance and impact.
               </p>
               <p>
-                Today, we stand as a testament to the power of digital marketing done right. Our team 
-                combines creativity, data-driven strategies, and cutting-edge technology to help our 
-                clients achieve their goals and exceed their expectations.
+                <b>Audience-Centric Approach:</b> We design campaigns that connect with the right audience and build meaningful engagement.
               </p>
+              <p>
+                <b>Results-Driven Approach:</b> Our focus is on measurable outcomes that support growth and long-term success.
+              </p>
+              <p>
+                <b>Continuous Learning:</b> We stay updated with the latest tools, trends, and platform changes to keep your marketing competitive.
+              </p>
+              <p>
+                <b>Future-Focused Execution:</b> Our strategies are designed not just for today, but to help your brand grow sustainably over time.
+              </p>
+              <Link target="_blank" href="https://cdn.jsdelivr.net/gh/wp-akash/Exista-Promo-Video@main/Exista_Brochure.pdf" className="inline-block mt-6 px-6 py-3 bg-primary text-primary-foreground rounded-lg hover:bg-primary/90 transition-colors">  Company Profile</Link>
             </div>
           </motion.div>
 

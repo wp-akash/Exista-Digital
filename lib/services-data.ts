@@ -33,6 +33,129 @@ export interface Service {
 
 export const services: Service[] = [
   {
+    id: "branding",
+    icon: PenTool,
+    title: "Branding & Design",
+    shortTitle: "Branding",
+    description: "Create a memorable brand identity that resonates with your audience and sets you apart.",
+    longDescription: "Your brand is more than a logo – it's the complete experience customers have with your company. Our branding and design services help businesses create compelling visual identities and brand strategies that differentiate them in the marketplace, build emotional connections with customers, and drive long-term success.",
+    heroImage: "/placeholder.svg?height=600&width=800",
+    features: [
+      "Logo design & development",
+      "Brand guidelines creation",
+      "Visual identity design",
+      "Print & digital design",
+      "Marketing collateral",
+      "Presentation design",
+      "Brand strategy",
+    ],
+    detailedFeatures: [
+      {
+        title: "Logo Design",
+        description: "Distinctive, memorable logos that capture your brand essence and work across all mediums.",
+      },
+      {
+        title: "Brand Strategy",
+        description: "Defining your brand positioning, voice, values, and messaging framework.",
+      },
+      {
+        title: "Visual Identity",
+        description: "Complete visual system including colors, typography, imagery, and graphic elements.",
+      },
+      {
+        title: "Brand Guidelines",
+        description: "Comprehensive documentation ensuring consistent brand application.",
+      },
+      {
+        title: "Marketing Collateral",
+        description: "Business cards, brochures, presentations, and promotional materials.",
+      },
+      {
+        title: "Digital Design",
+        description: "Social media templates, email designs, and digital advertising creatives.",
+      },
+    ],
+    process: [
+      { step: 1, title: "Brand Discovery", description: "Understanding your business, values, audience, and competitive landscape." },
+      { step: 2, title: "Strategy Development", description: "Defining brand positioning, personality, and messaging." },
+      { step: 3, title: "Visual Exploration", description: "Creating multiple design concepts and directions." },
+      { step: 4, title: "Refinement", description: "Developing the chosen direction into a complete identity system." },
+      { step: 5, title: "Brand Launch", description: "Rolling out the new brand across all touchpoints." },
+    ],
+    benefits: [
+      { title: "Differentiation", description: "Stand out from competitors with a unique visual identity." },
+      { title: "Recognition", description: "Build instant brand recognition and recall." },
+      { title: "Trust & Credibility", description: "Professional branding signals quality and reliability." },
+      { title: "Emotional Connection", description: "Connect with customers on a deeper, emotional level." },
+    ],
+    faqs: [
+      { question: "What's included in a complete branding package?", answer: "Logo design, color palette, typography, brand guidelines, business cards, letterhead, social media templates, and brand strategy document." },
+      { question: "How long does the branding process take?", answer: "A complete brand identity typically takes 4-8 weeks, depending on the scope and revision rounds needed." },
+      { question: "Can you rebrand our existing business?", answer: "Yes, we specialize in brand refreshes and complete rebrands, carefully evolving your identity while maintaining brand equity." },
+    ],
+  },
+  {
+    id: "Google Ads Marketing",
+    icon: Globe,
+    title: "Google Ads Marketing",
+    shortTitle: "Google Ads",
+    description: "Boost your online visibility and drive targeted traffic to your website with our expert Google Ads management services.",
+    longDescription: "In today's digital-first world, your website is often the first interaction potential customers have with your brand. We create stunning, high-performance websites that not only look beautiful but also drive conversions and deliver exceptional user experiences. Our development team combines cutting-edge technology with strategic design thinking to build websites that stand out in a crowded digital landscape.",
+    heroImage: "/placeholder.svg?height=600&width=800",
+    features: [
+      "Search Ads Management",
+      "Display Ads Management",
+      "Video Ads Management",
+      "Shopping Ads Management",
+      "Keyword & Audience Strategy",
+      "Ad Copy & Creative Development",
+    ],
+    detailedFeatures: [
+      {
+        title: "Custom Website Design",
+        description: "Unique, brand-aligned designs that capture your company's essence and resonate with your target audience.",
+      },
+      {
+        title: "Responsive Development",
+        description: "Mobile-first approach ensuring your website looks perfect on all devices, from smartphones to desktops.",
+      },
+      {
+        title: "Performance Optimization",
+        description: "Lightning-fast load times through advanced optimization techniques for better user experience and SEO.",
+      },
+      {
+        title: "CMS Integration",
+        description: "Easy-to-use content management systems that empower you to update your website without technical knowledge.",
+      },
+      {
+        title: "E-commerce Solutions",
+        description: "Full-featured online stores with secure payment processing, inventory management, and order tracking.",
+      },
+      {
+        title: "Ongoing Support",
+        description: "Continuous maintenance, security updates, and technical support to keep your website running smoothly.",
+      },
+    ],
+    process: [
+      { step: 1, title: "Discovery & Strategy", description: "We dive deep into understanding your business goals, target audience, and competitive landscape." },
+      { step: 2, title: "Wireframing & Design", description: "Creating visual blueprints and stunning designs that align with your brand identity." },
+      { step: 3, title: "Development", description: "Building your website using modern technologies for optimal performance and scalability." },
+      { step: 4, title: "Testing & Launch", description: "Rigorous testing across devices and browsers before a successful launch." },
+      { step: 5, title: "Support & Growth", description: "Ongoing maintenance, updates, and optimization to ensure continued success." },
+    ],
+    benefits: [
+      { title: "Increased Credibility", description: "A professional website establishes trust and authority in your industry." },
+      { title: "24/7 Availability", description: "Your website works for you around the clock, generating leads even while you sleep." },
+      { title: "Wider Reach", description: "Connect with customers globally and expand your market beyond geographical limitations." },
+      { title: "Cost-Effective Marketing", description: "Your website serves as a central hub for all marketing efforts, maximizing ROI." },
+    ],
+    faqs: [
+      { question: "How long does it take to build a website?", answer: "Typically 4-8 weeks depending on complexity. Simple landing pages can be completed in 1-2 weeks, while complex e-commerce sites may take 8-12 weeks." },
+      { question: "Do you provide website hosting?", answer: "Yes, we offer managed hosting solutions with SSL certificates, daily backups, and 99.9% uptime guarantee." },
+      { question: "Can I update the website myself?", answer: "Absolutely! We build all websites with user-friendly CMS platforms and provide training so you can easily manage your content." },
+    ],
+  },
+  {
     id: "web-development",
     icon: Globe,
     title: "Website Design & Development",
@@ -342,68 +465,7 @@ export const services: Service[] = [
       { question: "Can you help with marketplace selling?", answer: "Yes, we help optimize and advertise on Amazon, eBay, and other marketplaces." },
     ],
   },
-  {
-    id: "branding",
-    icon: PenTool,
-    title: "Branding & Design",
-    shortTitle: "Branding",
-    description: "Create a memorable brand identity that resonates with your audience and sets you apart.",
-    longDescription: "Your brand is more than a logo – it's the complete experience customers have with your company. Our branding and design services help businesses create compelling visual identities and brand strategies that differentiate them in the marketplace, build emotional connections with customers, and drive long-term success.",
-    heroImage: "/placeholder.svg?height=600&width=800",
-    features: [
-      "Logo design & development",
-      "Brand guidelines creation",
-      "Visual identity design",
-      "Print & digital design",
-      "Marketing collateral",
-      "Presentation design",
-      "Brand strategy",
-    ],
-    detailedFeatures: [
-      {
-        title: "Logo Design",
-        description: "Distinctive, memorable logos that capture your brand essence and work across all mediums.",
-      },
-      {
-        title: "Brand Strategy",
-        description: "Defining your brand positioning, voice, values, and messaging framework.",
-      },
-      {
-        title: "Visual Identity",
-        description: "Complete visual system including colors, typography, imagery, and graphic elements.",
-      },
-      {
-        title: "Brand Guidelines",
-        description: "Comprehensive documentation ensuring consistent brand application.",
-      },
-      {
-        title: "Marketing Collateral",
-        description: "Business cards, brochures, presentations, and promotional materials.",
-      },
-      {
-        title: "Digital Design",
-        description: "Social media templates, email designs, and digital advertising creatives.",
-      },
-    ],
-    process: [
-      { step: 1, title: "Brand Discovery", description: "Understanding your business, values, audience, and competitive landscape." },
-      { step: 2, title: "Strategy Development", description: "Defining brand positioning, personality, and messaging." },
-      { step: 3, title: "Visual Exploration", description: "Creating multiple design concepts and directions." },
-      { step: 4, title: "Refinement", description: "Developing the chosen direction into a complete identity system." },
-      { step: 5, title: "Brand Launch", description: "Rolling out the new brand across all touchpoints." },
-    ],
-    benefits: [
-      { title: "Differentiation", description: "Stand out from competitors with a unique visual identity." },
-      { title: "Recognition", description: "Build instant brand recognition and recall." },
-      { title: "Trust & Credibility", description: "Professional branding signals quality and reliability." },
-      { title: "Emotional Connection", description: "Connect with customers on a deeper, emotional level." },
-    ],
-    faqs: [
-      { question: "What's included in a complete branding package?", answer: "Logo design, color palette, typography, brand guidelines, business cards, letterhead, social media templates, and brand strategy document." },
-      { question: "How long does the branding process take?", answer: "A complete brand identity typically takes 4-8 weeks, depending on the scope and revision rounds needed." },
-      { question: "Can you rebrand our existing business?", answer: "Yes, we specialize in brand refreshes and complete rebrands, carefully evolving your identity while maintaining brand equity." },
-    ],
-  },
+  
   {
     id: "ppc",
     icon: TrendingUp,

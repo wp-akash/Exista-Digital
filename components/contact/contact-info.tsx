@@ -7,8 +7,8 @@ const contactDetails = [
   {
     icon: Mail,
     title: "Email",
-    value: "info@existadigital.com",
-    link: "mailto:info@existadigital.com",
+    value: "contact@existadigital.com",
+    link: "mailto:contact@existadigital.com",
   },
   {
     icon: Phone,

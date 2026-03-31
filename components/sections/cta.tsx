@@ -27,7 +27,7 @@ export function CTASection() {
           </div>
 
           <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-foreground text-balance">
-            Bring your project to life
+            Let’s Create Something Exceptional
           </h2>
           <p className="mt-4 max-w-2xl mx-auto text-muted-foreground leading-relaxed">
             Get innovative and creative solutions to turn your ideas into exceptional projects. 
@@ -42,8 +42,8 @@ export function CTASection() {
               </Link>
             </Button>
             <Button asChild variant="outline" size="lg" className="border-primary/30 text-primary hover:bg-primary hover:text-primary-foreground transition-colors">
-              <Link href="/services">
-                Explore Services
+              <Link href="/contact">
+                Start Your Project
               </Link>
             </Button>
           </div>

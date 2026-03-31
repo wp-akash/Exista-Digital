@@ -6,10 +6,11 @@ import { Badge } from '@/components/ui/badge'
 import { blogPosts } from '@/lib/blog-data'
 import { Calendar, Clock, User } from 'lucide-react'
 
-const ITEMS_PER_PAGE = 9
+const ITEMS_PER_PAGE = 6
 
 const BlogCard = ({ post }: { post: any }) => (
-  <Card className="group hover:shadow-lg transition-all">
+  <Card className="group hover:shadow-lg transition-all overflow-hidden"> 
+  
     <CardHeader className="p-0">
       <img src={post.image} alt={post.title} className="aspect-video w-full object-cover rounded-t-xl group-hover:scale-105 transition-transform" />
     </CardHeader>

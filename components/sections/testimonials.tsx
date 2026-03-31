@@ -5,21 +5,39 @@ import { Star, Quote } from "lucide-react"
 
 const testimonials = [
   {
-    name: "Sarah Johnson",
-    role: "CEO, TechStart Inc.",
-    content: "Exista Digital transformed our online presence completely. Our website traffic increased by 300% within just 6 months. Their team is incredibly professional and results-driven.",
+    name: "Mithai",
+    role: "Head of Business",
+    content: "Exista Digital really understood our brand and audience. Their content and ad strategy helped us get consistent engagement and real customer responses. The communication was smooth and results-driven",
     rating: 5,
   },
   {
-    name: "Michael Chen",
-    role: "Marketing Director, GlobalRetail",
-    content: "The SEO and content marketing strategies they implemented have been game-changing for our e-commerce business. We've seen a 150% increase in organic conversions.",
+    name: "Shirtex",
+    role: "Founder, GlobalRetail",
+    content: "We saw a clear improvement in reach and sales after working with Exista Digital. Their campaign planning was sharp, well-timed, and focused on actual conversions, not just views.",
     rating: 5,
   },
   {
-    name: "Emily Rodriguez",
+    name: "Sadakalo",
     role: "Founder, Creative Studios",
-    content: "Working with Exista Digital was a pleasure from start to finish. They understood our vision and delivered a stunning website that perfectly represents our brand.",
+    content: "What we liked most was their clarity and execution. Exista Digital didn’t overpromise. They planned properly, tested creatives, and delivered steady growth for our brand.",
+    rating: 5,
+  },
+  {
+    name: "Daily Shopping",
+    role: "Founder, Creative Studios",
+    content: "Our online performance improved significantly after partnering with Exista Digital. Their data-driven approach and constant optimization made a real difference.",
+    rating: 5,
+  },
+  {
+    name: "Anzara",
+    role: "Founder, Creative Studios",
+    content: "Exista Digital helped us structure our digital marketing the right way. Their strategy gave us better visibility and stronger brand positioning across platforms",
+    rating: 5,
+  },
+  {
+    name: "The ICT Hub",
+    role: "Founder, Creative Studios",
+    content: "Working with Exista Digital felt like working with an in-house team. They understood our objectives clearly and translated them into effective digital campaigns.",
     rating: 5,
   },
 ]

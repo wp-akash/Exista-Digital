@@ -24,6 +24,9 @@ export const metadata: Metadata = {
     description: 'Elevate your business with our comprehensive digital marketing services.',
     type: 'website',
   },
+   icons: {
+    icon: '/fav-icon.png', // 👈 favicon here
+  },
 }
 
 export const viewport: Viewport = {

@@ -171,3 +171,38 @@ html {
     padding: 0;
 }
 }
+
+
+/* Slider code */
+.logo-slider {
+  overflow: hidden;
+  width: 100%;
+  position: relative;
+}
+
+.logo-track {
+  display: flex;
+  gap: 24px;
+  width: max-content;
+  animation: scroll 25s linear infinite;
+  align-items: center;
+}
+
+.logo-item {
+  flex: 0 0 auto;
+  min-width: 180px;
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+/* optional pause on hover */
+.logo-slider:hover .logo-track {
+  animation-play-state: paused;
+}
