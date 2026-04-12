@@ -19,7 +19,7 @@ const contactDetails = [
   {
     icon: MapPin,
     title: "Address",
-    value: `House no. 8, 2nd Floor, Mohammadia Housing main road, Mohammadpur, Dhaka – 1207`,
+    value: `Level 4, Building: 18/2 Ring Road,Mohammadpur, Dhaka - 1207`,
     link: null,
   },
   {

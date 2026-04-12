@@ -1,16 +1,18 @@
 "use client"
 
-import { useState } from "react"
+import { useState, useRef } from "react" // useRef যোগ করা হয়েছে
 import { motion } from "framer-motion"
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
 import { Textarea } from "@/components/ui/textarea"
-import { Send, CheckCircle } from "lucide-react"
+import { Send, CheckCircle, Loader2 } from "lucide-react" // Loader যোগ করা হয়েছে
+import emailjs from "@emailjs/browser"
 
 const services = [
+  "Google Ads Marketing",
+  "Facebook Ads Marketing",
   "Web Development",
   "SEO",
-  "Social Media Marketing",
   "Content Marketing",
   "PPC Advertising",
   "E-commerce",
@@ -19,7 +21,9 @@ const services = [
 ]
 
 export function ContactForm() {
+  const formRef = useRef<HTMLFormElement>(null) // ফর্মের রেফারেন্স
   const [isSubmitted, setIsSubmitted] = useState(false)
+  const [isLoading, setIsLoading] = useState(false) // লোডিং স্টেট
   const [selectedServices, setSelectedServices] = useState<string[]>([])
 
   const toggleService = (service: string) => {
@@ -30,10 +34,25 @@ export function ContactForm() {
     )
   }
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault()
-    // Simulate form submission
-    setIsSubmitted(true)
+    setIsLoading(true)
+
+    // EmailJS এর মাধ্যমে ইমেইল পাঠানো
+    try {
+      await emailjs.sendForm(
+        'service_4j282ca',    // EmailJS থেকে প্রাপ্ত Service ID
+        'template_h3r237g',   // EmailJS থেকে প্রাপ্ত Template ID
+        formRef.current!,
+        'aFOHIuKdnKmCJc1td'     // EmailJS থেকে প্রাপ্ত Public Key
+      )
+      setIsSubmitted(true)
+    } catch (error) {
+      console.error("Failed to send email:", error)
+      alert("Something went wrong. Please try again.")
+    } finally {
+      setIsLoading(false)
+    }
   }
 
   if (isSubmitted) {
@@ -51,7 +70,10 @@ export function ContactForm() {
           We&apos;ve received your message and will get back to you within 24 hours.
         </p>
         <Button
-          onClick={() => setIsSubmitted(false)}
+          onClick={() => {
+            setIsSubmitted(false)
+            setSelectedServices([])
+          }}
           variant="outline"
           className="mt-6 border-primary/30 text-primary hover:bg-primary hover:text-primary-foreground transition-colors"
         >
@@ -73,7 +95,7 @@ export function ContactForm() {
         Fill out the form below and we&apos;ll get back to you as soon as possible.
       </p>
 
-      <form onSubmit={handleSubmit} className="space-y-6">
+      <form ref={formRef} onSubmit={handleSubmit} className="space-y-6">
         <div className="grid sm:grid-cols-2 gap-4">
           <div>
             <label htmlFor="firstName" className="block text-sm font-medium text-foreground mb-2">
@@ -81,6 +103,7 @@ export function ContactForm() {
             </label>
             <Input
               id="firstName"
+              name="first_name" // EmailJS template এর সাথে মিল রাখতে name যোগ করুন
               placeholder="John"
               required
               className="bg-secondary border-border focus:border-primary"
@@ -92,6 +115,7 @@ export function ContactForm() {
             </label>
             <Input
               id="lastName"
+              name="last_name"
               placeholder="Doe"
               required
               className="bg-secondary border-border focus:border-primary"
@@ -105,6 +129,7 @@ export function ContactForm() {
           </label>
           <Input
             id="email"
+            name="user_email"
             type="email"
             placeholder="john@example.com"
             required
@@ -118,10 +143,14 @@ export function ContactForm() {
           </label>
           <Input
             id="company"
+            name="company_name"
             placeholder="Your Company"
             className="bg-secondary border-border focus:border-primary"
           />
         </div>
+
+        {/* Selected Services কে ইমেইলে পাঠানোর জন্য একটি হিডেন ইনপুট */}
+        <input type="hidden" name="selected_services" value={selectedServices.join(", ")} />
 
         <div>
           <label className="block text-sm font-medium text-foreground mb-3">
@@ -151,6 +180,7 @@ export function ContactForm() {
           </label>
           <Textarea
             id="message"
+            name="message"
             placeholder="Tell us about your project..."
             rows={5}
             required
@@ -161,10 +191,20 @@ export function ContactForm() {
         <Button
           type="submit"
           size="lg"
+          disabled={isLoading}
           className="w-full bg-primary text-primary-foreground hover:bg-primary/90 shadow-lg shadow-primary/25"
         >
-          Send Message
-          <Send className="ml-2 h-4 w-4" />
+          {isLoading ? (
+            <>
+              Sending...
+              <Loader2 className="ml-2 h-4 w-4 animate-spin" />
+            </>
+          ) : (
+            <>
+              Send Message
+              <Send className="ml-2 h-4 w-4" />
+            </>
+          )}
         </Button>
       </form>
     </motion.div>

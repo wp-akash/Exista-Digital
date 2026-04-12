@@ -108,7 +108,8 @@ export function Footer() {
               <li className="flex items-start gap-3">
                 <MapPin className="h-5 w-5 flex-shrink-0 mt-0.5" style={{ color: '#4d8aff' }} />
                 <span className="text-sm text-background/70">
-                  House no. 8, 2nd Floor, Mohammadia Housing main road, Mohammadpur, Dhaka – 1207
+                  
+                Level 4, Building: 18/2 Ring Road,Mohammadpur, Dhaka - 1207
                 </span>
               </li>
             </ul>
