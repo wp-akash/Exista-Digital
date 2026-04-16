@@ -1,6 +1,5 @@
 import { Metadata } from "next"
-import { Header } from "@/components/header"
-import { Footer } from "@/components/footer"
+
 import { ServicesHero } from "@/components/services/services-hero"
 import { ServicesList } from "@/components/services/services-list"
 import { ServicesPricing } from "@/components/services/services-pricing"
@@ -15,7 +14,7 @@ export const metadata: Metadata = {
 export default function ServicesPage() {
   return (
     <>
-      <Header />
+     
       <main>
         <ServicesHero />
         <ServicesList />
@@ -23,7 +22,7 @@ export default function ServicesPage() {
         <ServicesFAQ />
         <CTASection />
       </main>
-      <Footer />
+      
     </>
   )
 }

@@ -62,7 +62,7 @@ export function ServicesPreview() {
               Explore our core expertise
             </p>
             <p className="mt-4 max-w-2xl text-muted-foreground leading-relaxed">
-              Comprehensive digital marketing services to help you achieve your business objectives.
+              Comprehensive Digital Marketing Services: Website Development, Social Media Marketing (SMM), SEO, and Content Creation.
             </p>
           </div>
           <Button asChild variant="outline" className="border-primary/30 text-primary hover:bg-primary hover:text-primary-foreground shrink-0 transition-colors">

@@ -9,20 +9,19 @@ gsap.registerPlugin(ScrollTrigger);
 export default function PromoVideo() {
   const sectionRef = useRef<HTMLDivElement>(null);
   const videoWrapRef = useRef<HTMLDivElement>(null);
-  const videoRef = useRef<HTMLVideoElement>(null);
 
   useEffect(() => {
-    const ctx = gsap.context(() => {
-      const section = sectionRef.current;
-      const videoWrap = videoWrapRef.current;
-      if (!section || !videoWrap) return;
+    // Only run GSAP if the window is wider than 768px
+    if (window.innerWidth <= 768) return;
 
-      gsap.to(videoWrap, {
+    const ctx = gsap.context(() => {
+      gsap.to(videoWrapRef.current, {
         width: "100vw",
         height: "100vh",
         borderRadius: "0px",
+        ease: "none",
         scrollTrigger: {
-          trigger: section,
+          trigger: sectionRef.current,
           start: "top top",
           end: "+=100%",
           scrub: 1.2,
@@ -46,6 +45,7 @@ export default function PromoVideo() {
           justify-content: center;
           margin: 0;
           padding: 0;
+          position: relative;
         }
 
         .promo-video-wrap {
@@ -55,7 +55,6 @@ export default function PromoVideo() {
           max-height: 93vh;
           border-radius: 20px;
           overflow: hidden;
-          will-change: width, height, border-radius;
           background: #000;
         }
 
@@ -65,12 +64,28 @@ export default function PromoVideo() {
           object-fit: cover;
           display: block;
         }
+
+        /* MOBILE OVERRIDES (GSAP DISABLED) */
+        @media (max-width: 768px) {
+          .promo-section {
+            height: auto;      /* Don't force full screen height */
+            padding: 40px 0;   /* Add some spacing */
+            display: block;    /* Standard flow */
+          }
+
+          .promo-video-wrap {
+            width: 90vw;       /* Slightly smaller than screen width */
+            height: 350px;     /* YOUR REQUESTED HEIGHT */
+            margin: 0 auto;    /* Center horizontally */
+            border-radius: 12px;
+            max-height: none;  /* Remove desktop constraint */
+          }
+        }
       `}</style>
 
       <section ref={sectionRef} className="promo-section">
         <div ref={videoWrapRef} className="promo-video-wrap">
           <video
-            ref={videoRef}
             autoPlay
             muted
             loop

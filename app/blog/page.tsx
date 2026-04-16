@@ -1,6 +1,6 @@
 import { Metadata } from "next"
-import { Header } from "@/components/header"
-import { Footer } from "@/components/footer"
+// import { Header } from "@/components/header"
+// import { Footer } from "@/components/footer"
 // import { ContactHero } from "@/components/contact/contact-hero"
 import { BlogHero } from "@/components/blog/blog-hero"
 import BlogGrid from "@/components/blog/blog-grid"
@@ -13,14 +13,14 @@ export const metadata: Metadata = {
 export default function BlogPage() {
   return (
     <>
-      <Header />
+      {/* <Header /> */}
       <main>
         {/* <ContactHero /> */}
         <BlogHero/>
         <BlogGrid/>
         
       </main>
-      <Footer />
+      {/* <Footer /> */}
     </>
   )
 }

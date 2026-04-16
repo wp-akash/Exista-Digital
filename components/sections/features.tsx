@@ -7,22 +7,22 @@ const features = [
   {
     icon: CheckCircle,
     title: "Perfection in Execution",
-    description: "We deliver pixel-perfect results with meticulous attention to detail in every project we undertake.",
+    description: "From strategy to delivery, we execute every plan with accuracy, consistency, and attention to detail.",
   },
   {
     icon: Target,
     title: "Unbeatable Strategy",
-    description: "Data-driven strategies tailored to your unique business goals and target audience.",
+    description: "We build smart, data-backed strategies designed to outperform the competition.",
   },
   {
     icon: Lightbulb,
     title: "Unique & Creative Design",
-    description: "Stand out with innovative designs that capture attention and drive engagement.",
+    description: "Unique designs that capture attention and engage your audience.",
   },
   {
     icon: TrendingUp,
     title: "Exemplary Results",
-    description: "Proven track record of delivering measurable growth and ROI for our clients.",
+    description: "Delivering measurable results that exceed expectations.",
   },
   {
     icon: Zap,
@@ -49,7 +49,7 @@ export function FeaturesSection() {
         >
           <h2 className="text-sm font-semibold text-primary uppercase tracking-wider">Why Choose Us</h2>
           <p className="mt-2 text-3xl sm:text-4xl font-bold tracking-tight text-foreground text-balance">
-            Get the best marketing plan for every step of your business
+            Smart marketing plans for every stage of your growth.
           </p>
           <p className="mt-4 max-w-2xl mx-auto text-muted-foreground leading-relaxed">
             We understand that every business is unique, which is why we take a personalized approach 

@@ -3,6 +3,8 @@ import { Inter, Space_Grotesk } from 'next/font/google'
 import { Analytics } from '@vercel/analytics/next'
 import './globals.css'
 import { FloatingActionButtons } from '@/components/floating-action-buttons'
+import { Header } from '@/components/header'
+import { Footer } from '@/components/footer'
 
 const inter = Inter({ 
   subsets: ['latin'],
@@ -42,11 +44,13 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" data-scroll-behavior="smooth" className={`${inter.variable} ${spaceGrotesk.variable}`}>
+      <Header/>
       <body className="font-sans antialiased">
         {children}
         <FloatingActionButtons />
         <Analytics />
       </body>
+      <Footer/>
     </html>
   )
 }

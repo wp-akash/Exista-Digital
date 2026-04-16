@@ -3,16 +3,17 @@ import { Facebook, Twitter, Instagram, Linkedin, Mail, Phone, MapPin } from "luc
 
 const navigation = {
   services: [
+    { name: "PPC Advertising", href: "/services#ppc" },
+    { name: "Content Marketing", href: "/services#content" },
     { name: "Web Development", href: "/services#web-development" },
     { name: "SEO Services", href: "/services#seo" },
-    { name: "Social Media Marketing", href: "/services#smm" },
-    { name: "Content Marketing", href: "/services#content" },
-    { name: "PPC Advertising", href: "/services#ppc" },
+    { name: "Social Media Marketing", href: "/services#smm" }
+    
   ],
   company: [
     { name: "About Us", href: "/about" },
     { name: "Portfolio", href: "/portfolio" },
-    { name: "Blog", href: "/blog" },
+    // { name: "Blog", href: "/blog" },
     { name: "Careers", href: "/careers" },
     { name: "Contact", href: "/contact" },
   ],
@@ -27,7 +28,7 @@ const navigation = {
 export function Footer() {
   return (
     <footer className="bg-foreground pt-10 md:pt-0">
-      <div className="mx-auto max-w-7xl px-6 py-16 lg:px-8">
+      <div className="mx-auto max-w-7xl px-6 py-16 pb-8 lg:px-8">
         <div className="grid grid-cols-1 gap-12 lg:grid-cols-4">
           {/* Brand */}
           <div className="lg:col-span-1">

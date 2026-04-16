@@ -51,7 +51,7 @@ export function AboutStory() {
             <div className="aspect-square rounded-3xl bg-card border border-border p-8 flex items-center justify-center card-shadow">
               <div className="text-center">
                 <div className="text-8xl font-bold gradient-text">5+</div>
-                <div className="mt-4 text-xl text-muted-foreground">Years of Excellence</div>
+                <div className="mt-4 text-xl text-muted-foreground">Years of Experience</div>
               </div>
             </div>
             {/* Decorative elements */}

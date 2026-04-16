@@ -1,6 +1,6 @@
 import { Metadata } from "next"
-import { Header } from "@/components/header"
-import { Footer } from "@/components/footer"
+// import { Header } from "@/components/header"
+// import { Footer } from "@/components/footer"
 import { AboutHero } from "@/components/about/about-hero"
 import { AboutStory } from "@/components/about/about-story"
 import { AboutValues } from "@/components/about/about-values"
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 export default function AboutPage() {
   return (
     <>
-      <Header />
+      {/* <Header /> */}
       <main>
         <AboutHero />
         <AboutStory />
@@ -29,7 +29,7 @@ export default function AboutPage() {
         <AboutTeam />
         <CTASection />
       </main>
-      <Footer />
+      {/* <Footer /> */}
     </>
   )
 }

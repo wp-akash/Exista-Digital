@@ -1,6 +1,4 @@
 import { Metadata } from "next"
-import { Header } from "@/components/header"
-import { Footer } from "@/components/footer"
 import { PortfolioHero } from "@/components/portfolio/portfolio-hero"
 import { PortfolioGrid } from "@/components/portfolio/portfolio-grid"
 import { PortfolioClients } from "@/components/portfolio/portfolio-clients"
@@ -14,14 +12,12 @@ export const metadata: Metadata = {
 export default function PortfolioPage() {
   return (
     <>
-      <Header />
       <main>
         <PortfolioHero />
         <PortfolioGrid />
         <PortfolioClients />
         <CTASection />
       </main>
-      <Footer />
     </>
   )
 }

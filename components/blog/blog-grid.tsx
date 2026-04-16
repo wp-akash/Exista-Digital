@@ -1,69 +1,74 @@
-"use client"
-import React, { useState } from 'react'
-import { Card, CardContent, CardFooter, CardHeader, CardTitle } from '@/components/ui/card'
-import { Button } from '@/components/ui/button'
-import { Badge } from '@/components/ui/badge'
-import { blogPosts } from '@/lib/blog-data'
-import { Calendar, Clock, User } from 'lucide-react'
+"use client";
+import React, { useState, useRef } from "react";
+import Link from "next/link";
 
-const ITEMS_PER_PAGE = 6
-
-const BlogCard = ({ post }: { post: any }) => (
-  <Card className="group hover:shadow-lg transition-all overflow-hidden"> 
-  
-    <CardHeader className="p-0">
-      <img src={post.image} alt={post.title} className="aspect-video w-full object-cover rounded-t-xl group-hover:scale-105 transition-transform" />
-    </CardHeader>
-    <CardContent className="p-6">
-      <div className="flex items-center gap-2 mb-3">
-        <Badge variant="secondary" className="text-xs">{post.category}</Badge>
-        <div className="flex items-center gap-1 text-xs text-muted-foreground">
-          <Calendar className="w-3 h-3" />
-          {new Date(post.date).toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric' })}
+const BlogCard = ({ author, title, date, excerpt, image, slug }: any) => {
+  return (
+    <div className="themed-blog-card">
+      <div className="card-image-wrapper">
+        <img src={image} alt={title} className="card-image" />
+      </div>
+      <div className="card-body">
+        <div className="card-meta text-sm text-gray-500 mb-2">
+          <span className="author-name">{author}</span>
+          <span className="meta-sep">/</span>
+          <span className="publish-date">{date}</span>
+        </div>
+        <h3 className="card-title"><Link href={`/blog/${slug}`} className="read-more-link">{title}</Link></h3>
+        <p className="card-excerpt">{excerpt}</p>
+        <div className="card-footer">
+          {/* Navigate to the folder /[slug] */}
+          <Link href={`/blog/${slug}`} className="read-more-link">
+            Read More <span className="arrow-icons">»</span>
+          </Link>
         </div>
       </div>
-      <CardTitle className="text-xl mb-3 line-clamp-2 group-hover:text-primary transition-colors">{post.title}</CardTitle>
-      <p className="text-muted-foreground text-sm line-clamp-3 mb-4">{post.excerpt}</p>
-      <div className="flex items-center justify-between text-xs text-muted-foreground">
-        <div className="flex items-center gap-1"><User className="w-3 h-3" />{post.author}</div>
-        <div className="flex items-center gap-1"><Clock className="w-3 h-3" />{post.readTime}</div>
-      </div>
-    </CardContent>
-    <CardFooter className="p-6 pt-0">
-      <div className="flex flex-wrap gap-1">
-        {post.tags.slice(0, 3).map((tag: string) => <Badge key={tag} variant="outline" className="text-xs">{tag}</Badge>)}
-        {post.tags.length > 3 && <Badge variant="outline" className="text-xs">+{post.tags.length - 3}</Badge>}
-      </div>
-    </CardFooter>
-  </Card>
-)
+    </div>
+  );
+};
 
-function BlogGrid() {
-  const [visibleItems, setVisibleItems] = useState(ITEMS_PER_PAGE)
-  const displayedPosts = blogPosts.slice(0, visibleItems)
-  const hasMore = visibleItems < blogPosts.length
+export default function BlogSection() {
+  const themeColor = "#0044cc";
+  
+  // Data with slugs added
+  const allPosts = Array.from({ length: 6 }).map((_, i) => {
+    const title = [
+      "Effective Product Listings for Furniture",
+      "Instagram Ad Agency Secrets",
+      "PPC Advertising Guide"
+    ][i % 3];
+    
+    return {
+      author: "Zubaer Ahammed ",
+      date: " Dec 30, 2025",
+      image: `https://picsum.photos/seed/${i + 10}/800/600`,
+      title: title,
+      excerpt: "Learn the professional process of digital marketing...",
+      slug: title.toLowerCase().replace(/ /g, "-") // Creates "ppc-advertising-guide"
+    };
+  });
 
   return (
-    <div className="py-24">
-        <div className="mx-auto max-w-7xl px-6 lg:px-8">
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-        {displayedPosts.map(post => <BlogCard key={post.id} post={post} />)}
+    <section className="blog-grid-section">
+      <div className="max-w-7xl mx-auto ">
+        <h2 className="text-3xl sm:text-4xl font-bold text-center mb-6">Our Insights</h2>
+        <div className="blog-grid">
+          {allPosts.map((post, idx) => <BlogCard key={idx} {...post} />)}
+        </div>
       </div>
-      {hasMore && (
-        <div className="flex justify-center">
-          <Button onClick={() => setVisibleItems(prev => prev + ITEMS_PER_PAGE)} variant="outline" size="lg" className="px-8">
-            Load More Posts
-          </Button>
-        </div>
-      )}
-      {!hasMore && blogPosts.length > ITEMS_PER_PAGE && (
-        <div className="text-center text-muted-foreground">
-          <p>You've reached the end of the blog posts.</p>
-        </div>
-      )}
-    </div>
-    </div>
-  )
+      <style>{`
+        .blog-grid-section { background: #FAFCFD; padding: 80px 20px; font-family: 'Inter', sans-serif; }
+        .blog-container { max-width: 1200px; margin: 0 auto; }
+        .section-title { text-align: center; margin-bottom: 50px; font-size: 32px; color: #111; }
+        .blog-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; }
+        .themed-blog-card { background: #fff; border: 1px solid ${themeColor}; border-radius: 8px; overflow: hidden; display: flex; flex-direction: column; }
+        .card-image { width: 100%; height: 200px; object-fit: cover; }
+        .card-body { padding: 20px; }
+        .card-title { font-size: 18px; margin: 10px 0; color: #111; }
+        .card-excerpt { font-size: 14px; color: #666; border-top: 2px solid ${themeColor}; padding-top: 10px; }
+        .read-more-link { color: #111; font-weight: 700; text-decoration: none; font-size: 13px; }
+        @media (max-width: 768px) { .blog-grid { grid-template-columns: 1fr; } }
+      `}</style>
+    </section>
+  );
 }
-
-export default BlogGrid

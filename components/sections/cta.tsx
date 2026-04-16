@@ -21,9 +21,9 @@ export function CTASection() {
           transition={{ duration: 0.6 }}
           className="relative p-8 md:p-12 bg-card rounded-3xl border border-border text-center card-shadow"
         >
-          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 border border-primary/20 mb-6">
-            <Sparkles className="h-4 w-4 text-primary" />
-            <span className="text-sm font-medium text-primary">Ready to grow your business?</span>
+          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary border border-primary/20 mb-6">
+            {/* <Sparkles className="h-4 w-4 text-primary" /> */}
+            <span className="text-sm font-medium text-white">Ready to grow your business?</span>
           </div>
 
           <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-foreground text-balance">
