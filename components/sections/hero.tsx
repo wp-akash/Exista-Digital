@@ -64,7 +64,7 @@ export function HeroSection() {
             </Link>
           </Button>
           <Button asChild variant="outline" size="lg" className="border-border text-foreground hover:bg-secondary h-12">
-            <Link href="/portfolio">
+            <Link href="/our-work">
               <Play className="mr-2 h-4 w-4" />
               View Our Work
             </Link>

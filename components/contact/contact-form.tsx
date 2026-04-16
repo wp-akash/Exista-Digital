@@ -44,7 +44,7 @@ export function ContactForm() {
         'service_4j282ca',    // EmailJS থেকে প্রাপ্ত Service ID
         'template_h3r237g',   // EmailJS থেকে প্রাপ্ত Template ID
         formRef.current!,
-        'aFOHIuKdnKmCJc1td'     // EmailJS থেকে প্রাপ্ত Public Key
+        'B7_TcpDt9K_4ir9aE'     // EmailJS থেকে প্রাপ্ত Public Key
       )
       setIsSubmitted(true)
     } catch (error) {

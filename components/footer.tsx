@@ -12,7 +12,7 @@ const navigation = {
   ],
   company: [
     { name: "About Us", href: "/about" },
-    { name: "Portfolio", href: "/portfolio" },
+    { name: "Our Work", href: "/our-work" },
     // { name: "Blog", href: "/blog" },
     { name: "Careers", href: "/careers" },
     { name: "Contact", href: "/contact" },
