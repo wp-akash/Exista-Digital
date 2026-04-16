@@ -8,7 +8,7 @@ import { Our_Work } from "../../components/ourwork/Our_Work";
 const works = [
   {
     id: 1,
-    title: "Finlay – Rooted in Purity, Designed for the Future",
+    title: "Sara's Cloud Kitchen (Covered Van Sticker)",
     category: "Brand Identity",
     src: "/our_work/01.webp",
     width: 800,
@@ -24,7 +24,7 @@ const works = [
   },
   {
     id: 3,
-    title: "Nurturing Creativity: Marketing That Inspires",
+    title: "Shirtex: Winter Sale Campaign",
     category: "Digital Marketing",
     src: "/our_work/03.webp",
     width: 400,
@@ -32,7 +32,7 @@ const works = [
   },
   {
     id: 4,
-    title: "Rebuilding the First Impression",
+    title: "Shirtex Website Launching Campaign",
     category: "Web Design",
     src: "/our_work/04.webp",
     width: 400,
@@ -40,7 +40,7 @@ const works = [
   },
   {
     id: 5,
-    title: "Running for Confidence: Women's Run Campaign",
+    title: "Fry Bucket: Breakfast Menu",
     category: "Campaign",
     src: "/our_work/05.png",
     width: 400,
@@ -48,7 +48,7 @@ const works = [
   },
   {
     id: 6,
-    title: "Saving Made Fun: How IPDC Spoke Gen Z's Language",
+    title: "Mithai : Valentine's day Campaign 2025",
     category: "Social Media",
     src: "/our_work/06.png",
     width: 800,
@@ -64,17 +64,17 @@ const works = [
   },
   {
     id: 8,
-    title: "Digital Campaign: Reaching Urban Youth",
+    title: "Digital Campaign: Al Khejurian Dates",
     category: "Campaign",
-    src: "/our_work/08.webp",
+    src: "/our_work/08.png",
     width: 400,
     height: 300,
   },
   {
     id: 9,
-    title: "Social Media Strategy for FMCG Launch",
+    title: "Treatment In Sri Lanka",
     category: "Social Media",
-    src: "/our_work/01.webp",
+    src: "/our_work/09.webp",
     width: 400,
     height: 260,
   },

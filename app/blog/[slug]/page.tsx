@@ -17,13 +17,13 @@ export default async function SingleBlogPage({ params }: { params: Promise<{ slu
   return (
     <>
     {/* <Header/> */}
-    <article className="single-blog-wrapper">
+    <article className="single-blog-wrapper pt-12">
       <div className="container">
         <header className="post-header">
           <Link href="/blog" className="back-btn">← Back to Insights</Link>
           <div className="category-tag">Digital Marketing</div>
           <h1 className="main-title" style={{ textTransform: 'capitalize' }}>{cleanTitle}</h1>
-          <div className="post-meta">Published by Md Saiful Islam • Dec 30, 2025</div>
+          <div className="post-meta">Published by Admin • Dec 30, 2025</div>
         </header>
 
         <div className="main-featured-image">
