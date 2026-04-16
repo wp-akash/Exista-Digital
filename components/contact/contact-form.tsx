@@ -41,7 +41,7 @@ export function ContactForm() {
     // EmailJS এর মাধ্যমে ইমেইল পাঠানো
     try {
       await emailjs.sendForm(
-        'service_4j282ca',    // EmailJS থেকে প্রাপ্ত Service ID
+        'service_4j282ca',    // EmailJS থেকে প্রাপ্ত Service ID, Template ID ,Public Key
         'template_h3r237g',   // EmailJS থেকে প্রাপ্ত Template ID
         formRef.current!,
         'B7_TcpDt9K_4ir9aE'     // EmailJS থেকে প্রাপ্ত Public Key
@@ -136,7 +136,19 @@ export function ContactForm() {
             className="bg-secondary border-border focus:border-primary"
           />
         </div>
-
+<div className="grid sm:grid-cols-2 gap-4">
+  <div>
+          <label htmlFor="phone" className="block text-sm font-medium text-foreground mb-2">
+            Phone Number
+          </label>
+          <Input
+            id="phone"
+            name="phone_number"
+            required
+            placeholder="Your Phone Number"
+            className="bg-secondary border-border focus:border-primary"
+          />
+        </div>
         <div>
           <label htmlFor="company" className="block text-sm font-medium text-foreground mb-2">
             Company Name
@@ -148,7 +160,8 @@ export function ContactForm() {
             className="bg-secondary border-border focus:border-primary"
           />
         </div>
-
+        
+</div>
         {/* Selected Services কে ইমেইলে পাঠানোর জন্য একটি হিডেন ইনপুট */}
         <input type="hidden" name="selected_services" value={selectedServices.join(", ")} />
 
