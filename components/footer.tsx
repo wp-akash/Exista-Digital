@@ -3,11 +3,13 @@ import { Facebook, Twitter, Instagram, Linkedin, Mail, Phone, MapPin } from "luc
 
 const navigation = {
   services: [
+     { name: "Social Media Marketing", href: "/services#smm" },
     { name: "PPC Advertising", href: "/services#ppc" },
     { name: "Content Marketing", href: "/services#content" },
-    { name: "Web Development", href: "/services#web-development" },
     { name: "SEO Services", href: "/services#seo" },
-    { name: "Social Media Marketing", href: "/services#smm" }
+    { name: "Web Development", href: "/services#web-development" },
+    
+   
     
   ],
   company: [
@@ -101,9 +103,7 @@ export function Footer() {
               </li>
               <li className="flex items-start gap-3">
                 <Phone className="h-5 w-5 flex-shrink-0 mt-0.5" style={{ color: '#4d8aff' }} />
-                <a href="tel:+8801816221339" className="text-sm text-background/70 hover:text-background transition-colors">
-                  
-                01816221339
+                <a href="tel:+8801349240124" className="text-sm text-background/70 hover:text-background transition-colors">01349240124
                 </a>
               </li>
               <li className="flex items-start gap-3">

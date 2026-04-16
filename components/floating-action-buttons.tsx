@@ -40,7 +40,7 @@ export function FloatingActionButtons() {
   }
 
   const openWhatsApp = () => {
-    const phoneNumber = "8801816221339"
+    const phoneNumber = "8801349240124"
     const message = "Hello! I'm interested in your digital marketing services."
     window.open(`https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`, "_blank")
   }
@@ -48,7 +48,7 @@ export function FloatingActionButtons() {
   return (
     <>
       {/* WhatsApp — bottom-left, always visible */}
-      <div className="fixed bottom-6 left-6 z-50 flex items-center justify-center">
+      <div className="fixed bottom-6 left-6 z-50 flex items-center justify-center hover:pointer">
         {/* Outer pulse ring 1 */}
         <motion.span
           animate={{ scale: [1, 1.9], opacity: [0.3, 0] }}
@@ -73,7 +73,7 @@ export function FloatingActionButtons() {
           whileHover={{ scale: 1.1 }}
           whileTap={{ scale: 0.95 }}
           aria-label="Chat on WhatsApp"
-          className="relative z-10 w-14 h-14 bg-[#25D366] hover:bg-[#1ebe5d] text-white rounded-full shadow-lg flex items-center justify-center"
+          className="relative z-10 w-14 h-14 bg-[#25D366] hover:bg-[#1ebe5d] text-white rounded-full shadow-lg flex items-center justify-center pointer"
         >
           <WhatsAppIcon />
         </motion.button>

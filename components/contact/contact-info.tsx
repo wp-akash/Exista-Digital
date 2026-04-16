@@ -10,11 +10,11 @@ const contactDetails = [
     value: "contact@existadigital.com",
     link: "mailto:contact@existadigital.com",
   },
-  {
+  { 
     icon: Phone,
     title: "Phone",
-    value: "01816221339",
-    link: "tel:+8801816221339",
+    value: "01349240124",
+    link: "tel:+8801349240124",
   },
   {
     icon: MapPin,
