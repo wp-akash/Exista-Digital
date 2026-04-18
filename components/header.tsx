@@ -34,9 +34,9 @@ export function Header() {
               <Image
                 src="/ED-Logo.png"
                 alt="Exista Digital Logo"
-                width={150}
+                width={130}
                 height={80}
-                className="inline-block"
+                className="inline-block vw-60 h-auto py-2"
               />
             </Link>
           </div>

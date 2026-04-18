@@ -74,8 +74,8 @@ export default function PromoVideo() {
           }
 
           .promo-video-wrap {
-            width: 90vw;       /* Slightly smaller than screen width */
-            height: 350px;     /* YOUR REQUESTED HEIGHT */
+            width: 93vw;       /* Slightly smaller than screen width */
+            height: 290px;     /* YOUR REQUESTED HEIGHT */
             margin: 0 auto;    /* Center horizontally */
             border-radius: 12px;
             max-height: none;  /* Remove desktop constraint */

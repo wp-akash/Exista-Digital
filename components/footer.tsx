@@ -46,9 +46,11 @@ export function Footer() {
             <div className="mt-6 flex gap-4">
               {navigation.social.map((item) => (
                 <a
+                  target="_blank"
+                  rel="noreferrer"
                   key={item.name}
                   href={item.href}
-                  className="text-background/60 hover:text-background transition-colors"
+                  className="w-10 h-10 rounded-xl bg-card border border-border flex items-center justify-center text-muted-foreground hover:bg-primary hover:text-primary-foreground hover:border-primary transition-colors card-shadow"
                   aria-label={item.name}
                 >
                   <item.icon className="h-5 w-5" />
