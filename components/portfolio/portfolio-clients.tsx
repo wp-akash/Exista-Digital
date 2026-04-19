@@ -28,9 +28,9 @@ export function PortfolioClients() {
             transition={{ duration: 0.6 }}
             className="text-center"
           >
-            <h2 className="text-sm font-semibold text-primary uppercase tracking-wider">
+            <span className="text-sm font-medium text-black bg-primary/10 px-3 py-2 rounded-full mb-1 inline-block">
               Trusted By
-            </h2>
+            </span>
 
             <p className="mt-2 text-3xl sm:text-4xl font-bold tracking-tight text-foreground">
               Brands that trust us

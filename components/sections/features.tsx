@@ -47,7 +47,7 @@ export function FeaturesSection() {
           transition={{ duration: 0.6 }}
           className="text-center"
         >
-          <h2 className="text-sm font-semibold text-primary uppercase tracking-wider">Why Choose Us</h2>
+          <h2 className="text-sm font-medium text-black bg-primary/10 px-3 py-2 mb-2 rounded-full inline-block">Why Choose Us</h2>
           <p className="mt-2 text-3xl sm:text-4xl font-bold tracking-tight text-foreground text-balance">
             Smart marketing plans for every stage of your growth.
           </p>

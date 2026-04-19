@@ -57,7 +57,7 @@ export function ServicesPreview() {
           className="flex flex-col md:flex-row md:items-end md:justify-between gap-6"
         >
           <div>
-            <h2 className="text-sm font-semibold text-primary uppercase tracking-wider">Our Services</h2>
+            <h2 className="text-sm mb-2 font-medium text-black bg-primary/10 px-3 py-2 rounded-full inline-block">Our Services</h2>
             <p className="mt-2 text-3xl sm:text-4xl font-bold tracking-tight text-foreground text-balance">
               Explore our core expertise
             </p>

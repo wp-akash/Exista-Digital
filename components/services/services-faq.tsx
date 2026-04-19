@@ -46,7 +46,7 @@ export function ServicesFAQ() {
           transition={{ duration: 0.6 }}
           className="text-center"
         >
-          <h2 className="text-sm font-semibold text-primary uppercase tracking-wider">FAQ</h2>
+          <span className="text-sm font-medium text-black bg-primary/10 px-3 py-2 rounded-full mb-1 inline-block">FAQ</span>
           <p className="mt-2 text-3xl sm:text-4xl font-bold tracking-tight text-foreground text-balance">
             Frequently asked questions
           </p>

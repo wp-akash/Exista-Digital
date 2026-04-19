@@ -91,13 +91,13 @@ export function ProcessSection() {
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true }}
             transition={{ duration: 0.5 }}
-            className="inline-block mb-6"
+            className="inline-block mb-2"
           >
-            <div className="px-4 py-2 rounded-full bg-primary/10 border border-primary/20 backdrop-blur-sm">
-              <p className="text-sm font-semibold text-primary uppercase tracking-widest">Our Process</p>
-            </div>
+            
+              <span className="text-sm font-medium text-black bg-primary/10 px-3 py-2 rounded-full inline-block">Our Process</span>
+            
           </motion.div>
-          <h2 className="mt-6 text-4xl md:text-5xl lg:text-6xl font-bold bg-gradient-to-r from-foreground to-foreground/60 bg-clip-text text-transparent tracking-tight">
+          <h2 className="mt-2 text-3xl sm:text-4xl font-bold tracking-tight text-foreground text-balance">
             How we deliver results
           </h2>
           <p className="mt-6 max-w-2xl mx-auto text-lg text-muted-foreground leading-relaxed">
