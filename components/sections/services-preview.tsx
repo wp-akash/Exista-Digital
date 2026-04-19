@@ -3,7 +3,7 @@
 import Link from "next/link"
 import { motion } from "framer-motion"
 import { Button } from "@/components/ui/button"
-import { ArrowRight, Globe, Search, Share2, FileText, ShoppingCart, PenTool } from "lucide-react"
+import { ArrowRight, Globe, Search, Share2, FileText, ShoppingCart, PenTool, Megaphone   } from "lucide-react"
 
 const services = [
   {
@@ -19,10 +19,10 @@ const services = [
     features: ["Search Ads Management", "Display Ads Managemen", "Video Ads Management", "Shopping Ads Management", "Keyword & Audience Strategy","Ad Copy & Creative Development"],
   },
   {
-    icon: Search,
-    title: "Search Engine Optimization",
-    description: "Boost your online visibility and rank higher on search engines.",
-    features: ["Keyword Research", "On-Page SEO", "Link Building", "Technical SEO"],
+    icon: Megaphone ,
+    title: "Meta Ads Marketing",
+    description: "Reach the right audience and turn attention into real results with strategic Meta Ads across Facebook and Instagram.",
+    features: ["Facebook Ads Management", "Instagram Ads Management", "Lead Generation Campaigns", "Conversion & Sales Campaigns"],
   },
   {
     icon: Share2,

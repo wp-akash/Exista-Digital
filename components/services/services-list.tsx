@@ -31,8 +31,8 @@ export function ServicesList() {
                   <h3 className="text-2xl font-bold text-foreground mb-4">{service.title}</h3>
                   <p className="text-muted-foreground leading-relaxed mb-6">{service.description}</p>
                   <Button asChild variant="outline" className="group/btn">
-                    <Link href={`/services/${service.id}`}>
-                      Learn More
+                    <Link href={`/contact`}>
+                      Get This Service
                       <ArrowRight className="ml-2 h-4 w-4 group-hover/btn:translate-x-1 transition-transform" />
                     </Link>
                   </Button>

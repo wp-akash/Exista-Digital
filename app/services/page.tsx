@@ -2,7 +2,7 @@ import { Metadata } from "next"
 
 import { ServicesHero } from "@/components/services/services-hero"
 import { ServicesList } from "@/components/services/services-list"
-import { ServicesPricing } from "@/components/services/services-pricing"
+// import { ServicesPricing } from "@/components/services/services-pricing"
 import { ServicesFAQ } from "@/components/services/services-faq"
 import { CTASection } from "@/components/sections/cta"
 
@@ -18,7 +18,7 @@ export default function ServicesPage() {
       <main>
         <ServicesHero />
         <ServicesList />
-        <ServicesPricing />
+        {/* <ServicesPricing /> */}
         <ServicesFAQ />
         <CTASection />
       </main>

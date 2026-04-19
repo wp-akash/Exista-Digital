@@ -4,7 +4,7 @@ import { Facebook, Twitter, Instagram, Linkedin, Mail, Phone, MapPin } from "luc
 const navigation = {
   services: [
      { name: "Social Media Marketing", href: "/services#smm" },
-    { name: "PPC Advertising", href: "/services#ppc" },
+    { name: "Meta Ads Marketing", href: "/services#ppc" },
     { name: "Content Marketing", href: "/services#content" },
     { name: "SEO Services", href: "/services#seo" },
     { name: "Web Development", href: "/services#web-development" },

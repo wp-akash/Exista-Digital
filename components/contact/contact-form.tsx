@@ -10,7 +10,7 @@ import emailjs from "@emailjs/browser"
 
 const services = [
   "Google Ads Marketing",
-  "Facebook Ads Marketing",
+  "Meta Ads Marketing",
   "Web Development",
   "SEO",
   "Content Marketing",

@@ -20,7 +20,7 @@ export function AboutStats() {
           transition={{ duration: 0.6 }}
           className="text-center mb-16"
         >
-          <h2 className="text-sm font-semibold text-primary uppercase tracking-wider">Our Impact</h2>
+          <span className="text-sm font-medium text-black bg-primary/10 px-3 py-2 rounded-full mb-1 inline-block">Our Impact</span>
           <p className="mt-2 text-3xl sm:text-4xl font-bold tracking-tight text-foreground text-balance">
             Numbers that speak for themselves
           </p>

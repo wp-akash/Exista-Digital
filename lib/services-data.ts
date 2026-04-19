@@ -99,7 +99,7 @@ export const services: Service[] = [
     icon: Globe,
     title: "Google Ads Marketing",
     shortTitle: "Google Ads",
-    description: "Boost your online visibility and drive targeted traffic to your website with our expert Google Ads management services.",
+    description: "Maximize your ROI with targeted Google Ads campaigns. From search and display to video and shopping ads, we create data-driven strategies that attract, engage, and convert your ideal audience. Whether it’s generating leads, boosting sales, or increasing brand visibility, our campaigns deliver measurable results.",
     longDescription: "In today's digital-first world, your website is often the first interaction potential customers have with your brand. We create stunning, high-performance websites that not only look beautiful but also drive conversions and deliver exceptional user experiences. Our development team combines cutting-edge technology with strategic design thinking to build websites that stand out in a crowded digital landscape.",
     heroImage: "/placeholder.svg?height=600&width=800",
     features: [
@@ -469,19 +469,18 @@ export const services: Service[] = [
   {
     id: "ppc",
     icon: TrendingUp,
-    title: "PPC Advertising",
-    shortTitle: "PPC",
-    description: "Get immediate visibility and drive targeted traffic with our pay-per-click advertising services.",
+    title: "Meta Ads Marketing",
+    shortTitle: "MAM",
+    description: "Reach the right audience and turn attention into real results with strategic Meta Ads across Facebook and Instagram. From awareness to conversion, we plan and manage campaigns that are focused on growth, engagement, and consistent ROI.",
     longDescription: "Pay-per-click advertising delivers immediate visibility and measurable results. Our PPC experts create and manage campaigns across Google Ads, social media platforms, and display networks to drive qualified traffic and conversions. We focus on maximizing ROI through strategic targeting, compelling ad creative, and continuous optimization.",
     heroImage: "/placeholder.svg?height=600&width=800",
     features: [
-      "Google Ads management",
-      "Facebook & Instagram Ads",
-      "LinkedIn advertising",
-      "Display advertising",
-      "Remarketing campaigns",
-      "A/B testing & optimization",
-      "ROI tracking & reporting",
+      "Facebook Ads Management",
+      "Instagram Ads Management",
+      "Lead Generation Campaigns",
+      "Conversion & Sales Campaigns",
+      "Audience Targeting & Retargeting Strategy",
+      "Ad Creative & Copy Development",
     ],
     detailedFeatures: [
       {
