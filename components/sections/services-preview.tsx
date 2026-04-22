@@ -13,17 +13,18 @@ const services = [
     features: ["Logo Design", "Brand Guidelines", "Visual Identity", "Print Design"],
   },
   {
-    icon: Globe,
-    title: "Google Ads Marketing",
-    description: "Maximize your ROI with targeted Google Ads campaigns that drive traffic and conversions.",
-    features: ["Search Ads Management", "Display Ads Managemen", "Video Ads Management", "Shopping Ads Management", "Keyword & Audience Strategy","Ad Copy & Creative Development"],
-  },
-  {
     icon: Megaphone ,
     title: "Meta Ads Marketing",
     description: "Reach the right audience and turn attention into real results with strategic Meta Ads across Facebook and Instagram.",
     features: ["Facebook Ads Management", "Instagram Ads Management", "Lead Generation Campaigns", "Conversion & Sales Campaigns"],
   },
+  {
+    icon: Globe,
+    title: "Google Ads Marketing",
+    description: "Maximize your ROI with targeted Google Ads campaigns that drive traffic and conversions.",
+    features: ["Search Ads Management", "Display Ads Managemen", "Video Ads Management", "Shopping Ads Management", "Keyword & Audience Strategy","Ad Copy & Creative Development"],
+  },
+  
   {
     icon: Share2,
     title: "Social Media Marketing",

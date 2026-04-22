@@ -3,8 +3,10 @@ import { Facebook, Twitter, Instagram, Linkedin, Mail, Phone, MapPin } from "luc
 
 const navigation = {
   services: [
-     { name: "Social Media Marketing", href: "/services#smm" },
+    { name: "Branding & Design", href: "/services#branding" },
     { name: "Meta Ads Marketing", href: "/services#ppc" },
+      { name: "Google Ads Marketing", href: "/services#Google-Ads-Marketing" },
+     { name: "Social Media Marketing", href: "/services#smm" },
     { name: "Content Marketing", href: "/services#content" },
     { name: "SEO Services", href: "/services#seo" },
     { name: "Web Development", href: "/services#web-development" },
