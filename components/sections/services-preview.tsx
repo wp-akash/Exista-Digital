@@ -3,7 +3,7 @@
 import Link from "next/link"
 import { motion } from "framer-motion"
 import { Button } from "@/components/ui/button"
-import { ArrowRight, Globe, Search, Share2, FileText, ShoppingCart, PenTool, Megaphone   } from "lucide-react"
+import { ArrowRight, Globe, Search, Share2, FileText, ShoppingCart, PenTool, Megaphone } from "lucide-react"
 
 const services = [
   {
@@ -13,7 +13,7 @@ const services = [
     features: ["Logo Design", "Brand Guidelines", "Visual Identity", "Print Design"],
   },
   {
-    icon: Megaphone ,
+    icon: Megaphone,
     title: "Meta Ads Marketing",
     description: "Reach the right audience and turn attention into real results with strategic Meta Ads across Facebook and Instagram.",
     features: ["Facebook Ads Management", "Instagram Ads Management", "Lead Generation Campaigns", "Conversion & Sales Campaigns"],
@@ -22,9 +22,9 @@ const services = [
     icon: Globe,
     title: "Google Ads Marketing",
     description: "Maximize your ROI with targeted Google Ads campaigns that drive traffic and conversions.",
-    features: ["Search Ads Management", "Display Ads Managemen", "Video Ads Management", "Shopping Ads Management", "Keyword & Audience Strategy","Ad Copy & Creative Development"],
+    features: ["Search Ads Management", "Display Ads Management", "Video Ads Management", "Shopping Ads Management", "Keyword & Audience Strategy", "Ad Copy & Creative Development"],
   },
-  
+
   {
     icon: Share2,
     title: "Social Media Marketing",
@@ -43,7 +43,7 @@ const services = [
     description: "Drive sales and growth for your online store with proven strategies.",
     features: ["Product SEO", "PPC Campaigns", "Email Marketing", "CRO"],
   },
-  
+
 ]
 
 export function ServicesPreview() {
@@ -86,7 +86,7 @@ export function ServicesPreview() {
             >
               {/* Gradient accent */}
               <div className="absolute top-0 left-0 right-0 h-1 bg-primary opacity-0 group-hover:opacity-100 transition-opacity" />
-              
+
               <div className="relative">
                 <div className="inline-flex items-center justify-center w-12 h-12 rounded-xl bg-primary/10 text-primary mb-4 group-hover:scale-110 transition-transform">
                   <service.icon className="h-6 w-6" />
