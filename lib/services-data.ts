@@ -1,4 +1,4 @@
-import { Globe, Search, Share2, FileText, ShoppingCart, PenTool, TrendingUp, Mail, LucideIcon } from "lucide-react"
+import { Globe, Search, Share2, FileText, ShoppingCart, PenTool, TrendingUp, Mail, LucideIcon, Building } from "lucide-react"
 
 export interface ServiceFeature {
   title: string
@@ -281,7 +281,7 @@ export const services: Service[] = [
   {
     id: "seo",
     icon: Search,
-    title: "Search Engine Optimization",
+    title: "Search Engine Optimization (SEO)",
     shortTitle: "SEO",
     description: "Boost your online visibility and rank higher on search engines with our comprehensive SEO strategies.",
     longDescription: "Search Engine Optimization is the cornerstone of sustainable digital growth. Our data-driven SEO strategies help businesses achieve top rankings on Google and other search engines, driving organic traffic that converts into customers. We combine technical expertise with creative content strategies to deliver long-term results that compound over time.",
@@ -526,8 +526,8 @@ export const services: Service[] = [
       { question: "Can you help with marketplace selling?", answer: "Yes, we help optimize and advertise on Amazon, eBay, and other marketplaces." },
     ],
   },
-  
-  
+
+
   {
     id: "email",
     icon: Mail,
@@ -544,6 +544,68 @@ export const services: Service[] = [
       "A/B testing",
       "Performance analytics",
       "Lead nurturing campaigns",
+    ],
+    detailedFeatures: [
+      {
+        title: "Email Strategy",
+        description: "Comprehensive email marketing plans aligned with your customer journey.",
+      },
+      {
+        title: "Template Design",
+        description: "Beautiful, mobile-responsive email templates that reflect your brand.",
+      },
+      {
+        title: "Automation Sequences",
+        description: "Welcome series, nurture campaigns, and behavioral triggers.",
+      },
+      {
+        title: "List Management",
+        description: "Segmentation, cleaning, and growth strategies for your email list.",
+      },
+      {
+        title: "Personalization",
+        description: "Dynamic content and personalization to increase engagement.",
+      },
+      {
+        title: "Deliverability Optimization",
+        description: "Ensuring your emails reach the inbox, not the spam folder.",
+      },
+    ],
+    process: [
+      { step: 1, title: "Audit & Strategy", description: "Reviewing current email performance and developing strategy." },
+      { step: 2, title: "List Optimization", description: "Cleaning, segmenting, and organizing your email database." },
+      { step: 3, title: "Template Development", description: "Creating branded, conversion-optimized email templates." },
+      { step: 4, title: "Automation Setup", description: "Building automated sequences for key customer touchpoints." },
+      { step: 5, title: "Optimize & Scale", description: "Testing, analyzing, and improving performance over time." },
+    ],
+    benefits: [
+      { title: "Highest ROI", description: "Email delivers $42 for every $1 spent on average." },
+      { title: "Direct Communication", description: "Reach your audience directly in their inbox." },
+      { title: "Personalization", description: "Deliver tailored messages based on behavior and preferences." },
+      { title: "Automation", description: "Set up once and let automated campaigns work 24/7." },
+    ],
+    faqs: [
+      { question: "What email platform do you work with?", answer: "We work with Mailchimp, Klaviyo, HubSpot, ActiveCampaign, ConvertKit, and other major email platforms." },
+      { question: "How often should we send emails?", answer: "Frequency depends on your audience and content. We help determine the optimal cadence through testing and analysis." },
+      { question: "Can you help grow our email list?", answer: "Yes, we implement lead generation strategies including lead magnets, pop-ups, and landing pages to grow your subscriber base." },
+    ],
+  },
+  {
+    id: "marketing",
+    icon: Building,
+    title: "Real Estate Marketing ",
+    shortTitle: "Email",
+    description: "Turn property projects into qualified leads and sales with a marketing system built specifically for real estate developers, land businesses, and property companies.",
+    longDescription: "Email marketing remains one of the most effective digital marketing channels with the highest ROI. Our email marketing services help you build relationships with subscribers, nurture leads through the buying journey, and drive repeat purchases through strategic, personalized email campaigns that deliver the right message at the right time.",
+    heroImage: "/placeholder.svg?height=600&width=800",
+    features: [
+      "Real estate lead generation & buyer qualification ",
+      "Meta & Google Ads for Real Estate ",
+      "Social media marketing for property brands ",
+      "Individual project branding & identity ",
+      "Project launch & pre-booking campaigns ",
+      "NRB (non-resident Bangladeshi) targeting ",
+      "Project landing pages with inquiry & site-visit forms",
     ],
     detailedFeatures: [
       {
