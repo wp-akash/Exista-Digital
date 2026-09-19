@@ -36,7 +36,8 @@ export function Header() {
                 alt="Exista Digital Logo"
                 width={130}
                 height={80}
-                className="inline-block vw-60 h-auto py-2"
+                priority
+                className="inline-block w-auto h-auto py-2"
               />
             </Link>
           </div>
@@ -109,7 +110,7 @@ export function Header() {
                   alt="Exista Digital Logo"
                   width={120}
                   height={64}
-                  className="inline-block"
+                  className="inline-block w-auto h-auto"
                 />
               </Link>
               <button
