@@ -3,7 +3,7 @@
 import Link from "next/link"
 import { motion } from "framer-motion"
 import { Button } from "@/components/ui/button"
-import { ArrowRight, Globe, Search, Share2, FileText, ShoppingCart, PenTool, Megaphone, Building } from "lucide-react"
+import { ArrowRight, Globe, Share2, ShoppingCart, PenTool, Megaphone, Building } from "lucide-react"
 
 const services = [
   {
