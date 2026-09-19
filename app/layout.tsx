@@ -1,17 +1,18 @@
 import type { Metadata, Viewport } from 'next'
 import { Inter, Space_Grotesk } from 'next/font/google'
 import { Analytics } from '@vercel/analytics/next'
+import { GoogleTagManager } from '@next/third-parties/google' // 👈 Import GTM
 import './globals.css'
 import { FloatingActionButtons } from '@/components/floating-action-buttons'
 import { Header } from '@/components/header'
 import { Footer } from '@/components/footer'
 
-const inter = Inter({ 
+const inter = Inter({
   subsets: ['latin'],
   variable: '--font-inter',
 })
 
-const spaceGrotesk = Space_Grotesk({ 
+const spaceGrotesk = Space_Grotesk({
   subsets: ['latin'],
   variable: '--font-space-grotesk',
 })
@@ -26,8 +27,8 @@ export const metadata: Metadata = {
     description: 'Elevate your business with our comprehensive digital marketing services.',
     type: 'website',
   },
-   icons: {
-    icon: '/fav-icon.png', // 👈 favicon here
+  icons: {
+    icon: '/fav-icon.png',
   },
 }
 
@@ -44,13 +45,14 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" data-scroll-behavior="smooth" className={`${inter.variable} ${spaceGrotesk.variable}`}>
-      <Header/>
+      <GoogleTagManager gtmId="GTM-TQQ9FRDM" /> {/* 👈 Automatically handles script & noscript */}
       <body className="font-sans antialiased">
+        <Header />
         {children}
         <FloatingActionButtons />
         <Analytics />
+        <Footer />
       </body>
-      <Footer/>
     </html>
   )
 }
