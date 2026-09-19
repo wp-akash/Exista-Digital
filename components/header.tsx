@@ -9,8 +9,9 @@ import Image from "next/image"
 
 const navigation = [
   { name: "Home", href: "/" },
-  { name: "Services", href: "/services" },
   { name: "About", href: "/about" },
+  { name: "Services", href: "/services" },
+
   { name: "Our Work", href: "/our-work" },
   { name: "Contact", href: "/contact" },
 ]
