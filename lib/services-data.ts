@@ -94,7 +94,67 @@ export const services: Service[] = [
       { question: "Can you rebrand our existing business?", answer: "Yes, we specialize in brand refreshes and complete rebrands, carefully evolving your identity while maintaining brand equity." },
     ],
   },
-
+  {
+    id: "ppc",
+    icon: TrendingUp,
+    title: "Meta Ads Marketing",
+    shortTitle: "MAM",
+    description: "Reach the right audience and turn attention into real results with strategic Meta Ads across Facebook and Instagram. From awareness to conversion, we plan and manage campaigns that are focused on growth, engagement, and consistent ROI.",
+    longDescription: "Pay-per-click advertising delivers immediate visibility and measurable results. Our PPC experts create and manage campaigns across Google Ads, social media platforms, and display networks to drive qualified traffic and conversions. We focus on maximizing ROI through strategic targeting, compelling ad creative, and continuous optimization.",
+    heroImage: "/placeholder.svg?height=600&width=800",
+    features: [
+      "Facebook Ads Management",
+      "Instagram Ads Management",
+      "Lead Generation Campaigns",
+      "Conversion & Sales Campaigns",
+      "Audience Targeting & Retargeting Strategy",
+      "Ad Creative & Copy Development",
+    ],
+    detailedFeatures: [
+      {
+        title: "Google Ads",
+        description: "Search, display, shopping, and YouTube advertising campaigns.",
+      },
+      {
+        title: "Social Ads",
+        description: "Targeted advertising on Facebook, Instagram, LinkedIn, and Twitter.",
+      },
+      {
+        title: "Remarketing",
+        description: "Re-engaging visitors who didn't convert with targeted ads across the web.",
+      },
+      {
+        title: "Landing Page Optimization",
+        description: "Creating high-converting landing pages that maximize ad spend efficiency.",
+      },
+      {
+        title: "Audience Targeting",
+        description: "Advanced targeting using demographics, interests, behaviors, and custom audiences.",
+      },
+      {
+        title: "Performance Analytics",
+        description: "Detailed tracking and reporting with clear ROI visibility.",
+      },
+    ],
+    process: [
+      { step: 1, title: "Account Audit", description: "Analyzing existing campaigns and identifying opportunities." },
+      { step: 2, title: "Strategy Development", description: "Creating a PPC strategy aligned with your goals and budget." },
+      { step: 3, title: "Campaign Setup", description: "Building campaigns with proper structure, targeting, and creatives." },
+      { step: 4, title: "Launch & Monitor", description: "Going live and closely monitoring performance." },
+      { step: 5, title: "Optimize & Scale", description: "Continuous optimization and scaling successful campaigns." },
+    ],
+    benefits: [
+      { title: "Immediate Results", description: "Start driving traffic and leads as soon as campaigns go live." },
+      { title: "Precise Targeting", description: "Reach exactly the audience most likely to convert." },
+      { title: "Measurable ROI", description: "Track every click, conversion, and dollar spent." },
+      { title: "Budget Control", description: "Complete control over spending with flexible budgets." },
+    ],
+    faqs: [
+      { question: "What's the minimum budget for PPC?", answer: "We recommend a minimum of $1,000/month in ad spend for meaningful results, plus management fees. Optimal budgets vary by industry and goals." },
+      { question: "How quickly will I see results?", answer: "You can see traffic immediately, but campaigns typically need 2-4 weeks of data before optimization and 2-3 months to reach optimal performance." },
+      { question: "Do you manage social media ads?", answer: "Yes, we manage advertising across all major social platforms including Facebook, Instagram, LinkedIn, Twitter, and TikTok." },
+    ],
+  },
   {
     id: "Google-Ads-Marketing",
     icon: Globe,
@@ -154,6 +214,254 @@ export const services: Service[] = [
       { question: "How long does it take to build a website?", answer: "Typically 4-8 weeks depending on complexity. Simple landing pages can be completed in 1-2 weeks, while complex e-commerce sites may take 8-12 weeks." },
       { question: "Do you provide website hosting?", answer: "Yes, we offer managed hosting solutions with SSL certificates, daily backups, and 99.9% uptime guarantee." },
       { question: "Can I update the website myself?", answer: "Absolutely! We build all websites with user-friendly CMS platforms and provide training so you can easily manage your content." },
+    ],
+  },
+  {
+    id: "smm",
+    icon: Share2,
+    title: "Social Media Marketing",
+    shortTitle: "Social Media",
+    description: "Build your brand presence and engage with your audience across all major social media platforms.",
+    longDescription: "Social media is where your customers spend their time, and it's where your brand needs to be. Our social media marketing services help you build authentic connections with your audience, increase brand awareness, and drive meaningful engagement that translates into business growth. We create compelling content strategies tailored to each platform's unique dynamics.",
+    heroImage: "/placeholder.svg?height=600&width=800",
+    features: [
+      "Channel specific social media services",
+      "Content strategy",
+      "Content creation & development",
+      "Content publishing",
+      "Social media branding",
+      "Campaign & community management",
+      "Influencer partnerships",
+    ],
+    detailedFeatures: [
+      {
+        title: "Social Media Strategy",
+        description: "Comprehensive strategies tailored to your brand voice, audience, and business objectives.",
+      },
+      {
+        title: "Content Creation",
+        description: "Eye-catching graphics, engaging videos, and compelling copy that resonates with your audience.",
+      },
+      {
+        title: "Community Management",
+        description: "Active engagement with your followers, responding to comments, and building relationships.",
+      },
+      {
+        title: "Paid Social Advertising",
+        description: "Targeted ad campaigns on Facebook, Instagram, LinkedIn, and other platforms.",
+      },
+      {
+        title: "Influencer Marketing",
+        description: "Connecting your brand with relevant influencers to expand reach and credibility.",
+      },
+      {
+        title: "Analytics & Reporting",
+        description: "Detailed insights into performance metrics with actionable recommendations.",
+      },
+    ],
+    process: [
+      { step: 1, title: "Social Audit", description: "Analyzing your current social presence and competitor strategies." },
+      { step: 2, title: "Strategy Creation", description: "Developing a content calendar and engagement strategy." },
+      { step: 3, title: "Content Production", description: "Creating high-quality, platform-optimized content." },
+      { step: 4, title: "Publishing & Engagement", description: "Posting content and actively engaging with your community." },
+      { step: 5, title: "Analysis & Optimization", description: "Measuring results and refining strategies for better performance." },
+    ],
+    benefits: [
+      { title: "Brand Awareness", description: "Reach millions of potential customers where they spend their time." },
+      { title: "Customer Loyalty", description: "Build lasting relationships through authentic engagement." },
+      { title: "Direct Communication", description: "Connect with your audience in real-time and gather valuable feedback." },
+      { title: "Cost-Effective Reach", description: "Achieve significant exposure at a fraction of traditional advertising costs." },
+    ],
+    faqs: [
+      { question: "Which platforms should my business be on?", answer: "It depends on your target audience. We help identify where your customers are most active and focus efforts there for maximum impact." },
+      { question: "How often should we post?", answer: "Posting frequency varies by platform. We develop a customized content calendar that maintains consistent engagement without overwhelming your audience." },
+      { question: "Do you handle negative comments?", answer: "Yes, our community management includes professional handling of negative feedback, turning potential issues into opportunities." },
+    ],
+  },
+  {
+    id: "marketing",
+    icon: Building,
+    title: "Real Estate Marketing ",
+    shortTitle: "Email",
+    description: "Turn property projects into qualified leads and sales with a marketing system built specifically for real estate developers, land businesses, and property companies.",
+    longDescription: "Email marketing remains one of the most effective digital marketing channels with the highest ROI. Our email marketing services help you build relationships with subscribers, nurture leads through the buying journey, and drive repeat purchases through strategic, personalized email campaigns that deliver the right message at the right time.",
+    heroImage: "/placeholder.svg?height=600&width=800",
+    features: [
+      "Real estate lead generation & buyer qualification ",
+      "Meta & Google Ads for Real Estate ",
+      "Social media marketing for property brands ",
+      "Individual project branding & identity ",
+      "Project launch & pre-booking campaigns ",
+      "NRB (non-resident Bangladeshi) targeting ",
+      "Project landing pages with inquiry & site-visit forms",
+    ],
+    detailedFeatures: [
+      {
+        title: "Email Strategy",
+        description: "Comprehensive email marketing plans aligned with your customer journey.",
+      },
+      {
+        title: "Template Design",
+        description: "Beautiful, mobile-responsive email templates that reflect your brand.",
+      },
+      {
+        title: "Automation Sequences",
+        description: "Welcome series, nurture campaigns, and behavioral triggers.",
+      },
+      {
+        title: "List Management",
+        description: "Segmentation, cleaning, and growth strategies for your email list.",
+      },
+      {
+        title: "Personalization",
+        description: "Dynamic content and personalization to increase engagement.",
+      },
+      {
+        title: "Deliverability Optimization",
+        description: "Ensuring your emails reach the inbox, not the spam folder.",
+      },
+    ],
+    process: [
+      { step: 1, title: "Audit & Strategy", description: "Reviewing current email performance and developing strategy." },
+      { step: 2, title: "List Optimization", description: "Cleaning, segmenting, and organizing your email database." },
+      { step: 3, title: "Template Development", description: "Creating branded, conversion-optimized email templates." },
+      { step: 4, title: "Automation Setup", description: "Building automated sequences for key customer touchpoints." },
+      { step: 5, title: "Optimize & Scale", description: "Testing, analyzing, and improving performance over time." },
+    ],
+    benefits: [
+      { title: "Highest ROI", description: "Email delivers $42 for every $1 spent on average." },
+      { title: "Direct Communication", description: "Reach your audience directly in their inbox." },
+      { title: "Personalization", description: "Deliver tailored messages based on behavior and preferences." },
+      { title: "Automation", description: "Set up once and let automated campaigns work 24/7." },
+    ],
+    faqs: [
+      { question: "What email platform do you work with?", answer: "We work with Mailchimp, Klaviyo, HubSpot, ActiveCampaign, ConvertKit, and other major email platforms." },
+      { question: "How often should we send emails?", answer: "Frequency depends on your audience and content. We help determine the optimal cadence through testing and analysis." },
+      { question: "Can you help grow our email list?", answer: "Yes, we implement lead generation strategies including lead magnets, pop-ups, and landing pages to grow your subscriber base." },
+    ],
+  },
+  {
+    id: "ecommerce",
+    icon: ShoppingCart,
+    title: "E-commerce Marketing",
+    shortTitle: "E-commerce",
+    description: "Drive sales and growth for your online store with proven e-commerce marketing strategies.",
+    longDescription: "E-commerce success requires a unique blend of marketing strategies optimized for online selling. Our e-commerce marketing services help online retailers increase traffic, improve conversion rates, and maximize customer lifetime value. We understand the nuances of online shopping behavior and create strategies that turn browsers into buyers.",
+    heroImage: "/placeholder.svg?height=600&width=800",
+    features: [
+      "E-commerce SEO",
+      "E-commerce content marketing",
+      "E-commerce PPC management",
+      "E-commerce website design",
+      "Conversion rate optimization (CRO)",
+      "Email marketing automation",
+      "E-commerce SMM",
+    ],
+    detailedFeatures: [
+      {
+        title: "E-commerce SEO",
+        description: "Product page optimization, category structure, and technical SEO for online stores.",
+      },
+      {
+        title: "Shopping Campaigns",
+        description: "Google Shopping, Facebook Shops, and marketplace advertising management.",
+      },
+      {
+        title: "Conversion Optimization",
+        description: "A/B testing, UX improvements, and checkout optimization to increase sales.",
+      },
+      {
+        title: "Email Automation",
+        description: "Abandoned cart recovery, post-purchase sequences, and promotional campaigns.",
+      },
+      {
+        title: "Product Feed Management",
+        description: "Optimizing product data for shopping platforms and marketplaces.",
+      },
+      {
+        title: "Customer Retention",
+        description: "Loyalty programs, retargeting, and personalized marketing strategies.",
+      },
+    ],
+    process: [
+      { step: 1, title: "Store Audit", description: "Analyzing your e-commerce platform, products, and current performance." },
+      { step: 2, title: "Strategy Planning", description: "Developing a comprehensive e-commerce growth strategy." },
+      { step: 3, title: "Implementation", description: "Executing SEO, PPC, email, and social strategies." },
+      { step: 4, title: "Optimization", description: "Continuous testing and refinement of product pages and campaigns." },
+      { step: 5, title: "Scale & Grow", description: "Expanding successful strategies and exploring new opportunities." },
+    ],
+    benefits: [
+      { title: "Increased Sales", description: "Drive more qualified traffic and convert more visitors into customers." },
+      { title: "Higher AOV", description: "Strategies to increase average order value through upselling and cross-selling." },
+      { title: "Customer Retention", description: "Build loyalty and increase repeat purchases." },
+      { title: "Competitive Advantage", description: "Stand out in crowded marketplaces with optimized presence." },
+    ],
+    faqs: [
+      { question: "Which e-commerce platforms do you work with?", answer: "We work with Shopify, WooCommerce, Magento, BigCommerce, and custom e-commerce solutions." },
+      { question: "How do you handle seasonal campaigns?", answer: "We plan ahead for peak seasons with inventory-aware campaigns, special promotions, and scaled advertising budgets." },
+      { question: "Can you help with marketplace selling?", answer: "Yes, we help optimize and advertise on Amazon, eBay, and other marketplaces." },
+    ],
+  },
+  {
+    id: "content",
+    icon: FileText,
+    title: "Content Marketing",
+    shortTitle: "Content",
+    description: "Create compelling content that attracts, engages, and converts your target audience.",
+    longDescription: "Content is the fuel that powers digital marketing success. Our content marketing services help you create valuable, relevant content that attracts your ideal customers, establishes thought leadership, and drives profitable customer action. From blog posts to videos, we develop content strategies that deliver measurable results.",
+    heroImage: "/placeholder.svg?height=600&width=800",
+    features: [
+      "Content strategy development",
+      "Content optimization",
+      "Blog & article creation",
+      "Content promotion",
+      "Web & social media content",
+      "Video content production",
+      "Landing page copywriting",
+    ],
+    detailedFeatures: [
+      {
+        title: "Content Strategy",
+        description: "Data-driven content plans aligned with your customer journey and business goals.",
+      },
+      {
+        title: "Blog Writing",
+        description: "SEO-optimized articles that establish expertise and drive organic traffic.",
+      },
+      {
+        title: "Video Production",
+        description: "Engaging video content from concept to final production for all platforms.",
+      },
+      {
+        title: "Copywriting",
+        description: "Persuasive copy for websites, ads, emails, and marketing materials.",
+      },
+      {
+        title: "Content Distribution",
+        description: "Strategic promotion across owned, earned, and paid channels.",
+      },
+      {
+        title: "Performance Tracking",
+        description: "Measuring content impact on traffic, engagement, leads, and revenue.",
+      },
+    ],
+    process: [
+      { step: 1, title: "Content Audit", description: "Evaluating existing content and identifying gaps and opportunities." },
+      { step: 2, title: "Strategy Development", description: "Creating a content roadmap aligned with business objectives." },
+      { step: 3, title: "Content Creation", description: "Producing high-quality, engaging content across formats." },
+      { step: 4, title: "Distribution", description: "Promoting content through optimal channels for maximum reach." },
+      { step: 5, title: "Measurement", description: "Analyzing performance and iterating for continuous improvement." },
+    ],
+    benefits: [
+      { title: "Thought Leadership", description: "Position your brand as an industry expert and trusted resource." },
+      { title: "Lead Generation", description: "Attract qualified leads through valuable, educational content." },
+      { title: "SEO Benefits", description: "Quality content improves search rankings and organic visibility." },
+      { title: "Customer Education", description: "Help customers understand your products and make informed decisions." },
+    ],
+    faqs: [
+      { question: "What types of content do you create?", answer: "We create blog posts, articles, whitepapers, case studies, infographics, videos, social media content, email campaigns, and more." },
+      { question: "How do you measure content success?", answer: "We track metrics like traffic, engagement, time on page, conversions, social shares, and ultimately, revenue impact." },
+      { question: "Can you write for technical industries?", answer: "Yes, we have experienced writers across various industries who can create authoritative content in specialized fields." },
     ],
   },
   {
@@ -281,194 +589,6 @@ export const services: Service[] = [
     ],
   },
   {
-    id: "smm",
-    icon: Share2,
-    title: "Social Media Marketing",
-    shortTitle: "Social Media",
-    description: "Build your brand presence and engage with your audience across all major social media platforms.",
-    longDescription: "Social media is where your customers spend their time, and it's where your brand needs to be. Our social media marketing services help you build authentic connections with your audience, increase brand awareness, and drive meaningful engagement that translates into business growth. We create compelling content strategies tailored to each platform's unique dynamics.",
-    heroImage: "/placeholder.svg?height=600&width=800",
-    features: [
-      "Channel specific social media services",
-      "Content strategy",
-      "Content creation & development",
-      "Content publishing",
-      "Social media branding",
-      "Campaign & community management",
-      "Influencer partnerships",
-    ],
-    detailedFeatures: [
-      {
-        title: "Social Media Strategy",
-        description: "Comprehensive strategies tailored to your brand voice, audience, and business objectives.",
-      },
-      {
-        title: "Content Creation",
-        description: "Eye-catching graphics, engaging videos, and compelling copy that resonates with your audience.",
-      },
-      {
-        title: "Community Management",
-        description: "Active engagement with your followers, responding to comments, and building relationships.",
-      },
-      {
-        title: "Paid Social Advertising",
-        description: "Targeted ad campaigns on Facebook, Instagram, LinkedIn, and other platforms.",
-      },
-      {
-        title: "Influencer Marketing",
-        description: "Connecting your brand with relevant influencers to expand reach and credibility.",
-      },
-      {
-        title: "Analytics & Reporting",
-        description: "Detailed insights into performance metrics with actionable recommendations.",
-      },
-    ],
-    process: [
-      { step: 1, title: "Social Audit", description: "Analyzing your current social presence and competitor strategies." },
-      { step: 2, title: "Strategy Creation", description: "Developing a content calendar and engagement strategy." },
-      { step: 3, title: "Content Production", description: "Creating high-quality, platform-optimized content." },
-      { step: 4, title: "Publishing & Engagement", description: "Posting content and actively engaging with your community." },
-      { step: 5, title: "Analysis & Optimization", description: "Measuring results and refining strategies for better performance." },
-    ],
-    benefits: [
-      { title: "Brand Awareness", description: "Reach millions of potential customers where they spend their time." },
-      { title: "Customer Loyalty", description: "Build lasting relationships through authentic engagement." },
-      { title: "Direct Communication", description: "Connect with your audience in real-time and gather valuable feedback." },
-      { title: "Cost-Effective Reach", description: "Achieve significant exposure at a fraction of traditional advertising costs." },
-    ],
-    faqs: [
-      { question: "Which platforms should my business be on?", answer: "It depends on your target audience. We help identify where your customers are most active and focus efforts there for maximum impact." },
-      { question: "How often should we post?", answer: "Posting frequency varies by platform. We develop a customized content calendar that maintains consistent engagement without overwhelming your audience." },
-      { question: "Do you handle negative comments?", answer: "Yes, our community management includes professional handling of negative feedback, turning potential issues into opportunities." },
-    ],
-  },
-  {
-    id: "content",
-    icon: FileText,
-    title: "Content Marketing",
-    shortTitle: "Content",
-    description: "Create compelling content that attracts, engages, and converts your target audience.",
-    longDescription: "Content is the fuel that powers digital marketing success. Our content marketing services help you create valuable, relevant content that attracts your ideal customers, establishes thought leadership, and drives profitable customer action. From blog posts to videos, we develop content strategies that deliver measurable results.",
-    heroImage: "/placeholder.svg?height=600&width=800",
-    features: [
-      "Content strategy development",
-      "Content optimization",
-      "Blog & article creation",
-      "Content promotion",
-      "Web & social media content",
-      "Video content production",
-      "Landing page copywriting",
-    ],
-    detailedFeatures: [
-      {
-        title: "Content Strategy",
-        description: "Data-driven content plans aligned with your customer journey and business goals.",
-      },
-      {
-        title: "Blog Writing",
-        description: "SEO-optimized articles that establish expertise and drive organic traffic.",
-      },
-      {
-        title: "Video Production",
-        description: "Engaging video content from concept to final production for all platforms.",
-      },
-      {
-        title: "Copywriting",
-        description: "Persuasive copy for websites, ads, emails, and marketing materials.",
-      },
-      {
-        title: "Content Distribution",
-        description: "Strategic promotion across owned, earned, and paid channels.",
-      },
-      {
-        title: "Performance Tracking",
-        description: "Measuring content impact on traffic, engagement, leads, and revenue.",
-      },
-    ],
-    process: [
-      { step: 1, title: "Content Audit", description: "Evaluating existing content and identifying gaps and opportunities." },
-      { step: 2, title: "Strategy Development", description: "Creating a content roadmap aligned with business objectives." },
-      { step: 3, title: "Content Creation", description: "Producing high-quality, engaging content across formats." },
-      { step: 4, title: "Distribution", description: "Promoting content through optimal channels for maximum reach." },
-      { step: 5, title: "Measurement", description: "Analyzing performance and iterating for continuous improvement." },
-    ],
-    benefits: [
-      { title: "Thought Leadership", description: "Position your brand as an industry expert and trusted resource." },
-      { title: "Lead Generation", description: "Attract qualified leads through valuable, educational content." },
-      { title: "SEO Benefits", description: "Quality content improves search rankings and organic visibility." },
-      { title: "Customer Education", description: "Help customers understand your products and make informed decisions." },
-    ],
-    faqs: [
-      { question: "What types of content do you create?", answer: "We create blog posts, articles, whitepapers, case studies, infographics, videos, social media content, email campaigns, and more." },
-      { question: "How do you measure content success?", answer: "We track metrics like traffic, engagement, time on page, conversions, social shares, and ultimately, revenue impact." },
-      { question: "Can you write for technical industries?", answer: "Yes, we have experienced writers across various industries who can create authoritative content in specialized fields." },
-    ],
-  },
-  {
-    id: "ecommerce",
-    icon: ShoppingCart,
-    title: "E-commerce Marketing",
-    shortTitle: "E-commerce",
-    description: "Drive sales and growth for your online store with proven e-commerce marketing strategies.",
-    longDescription: "E-commerce success requires a unique blend of marketing strategies optimized for online selling. Our e-commerce marketing services help online retailers increase traffic, improve conversion rates, and maximize customer lifetime value. We understand the nuances of online shopping behavior and create strategies that turn browsers into buyers.",
-    heroImage: "/placeholder.svg?height=600&width=800",
-    features: [
-      "E-commerce SEO",
-      "E-commerce content marketing",
-      "E-commerce PPC management",
-      "E-commerce website design",
-      "Conversion rate optimization (CRO)",
-      "Email marketing automation",
-      "E-commerce SMM",
-    ],
-    detailedFeatures: [
-      {
-        title: "E-commerce SEO",
-        description: "Product page optimization, category structure, and technical SEO for online stores.",
-      },
-      {
-        title: "Shopping Campaigns",
-        description: "Google Shopping, Facebook Shops, and marketplace advertising management.",
-      },
-      {
-        title: "Conversion Optimization",
-        description: "A/B testing, UX improvements, and checkout optimization to increase sales.",
-      },
-      {
-        title: "Email Automation",
-        description: "Abandoned cart recovery, post-purchase sequences, and promotional campaigns.",
-      },
-      {
-        title: "Product Feed Management",
-        description: "Optimizing product data for shopping platforms and marketplaces.",
-      },
-      {
-        title: "Customer Retention",
-        description: "Loyalty programs, retargeting, and personalized marketing strategies.",
-      },
-    ],
-    process: [
-      { step: 1, title: "Store Audit", description: "Analyzing your e-commerce platform, products, and current performance." },
-      { step: 2, title: "Strategy Planning", description: "Developing a comprehensive e-commerce growth strategy." },
-      { step: 3, title: "Implementation", description: "Executing SEO, PPC, email, and social strategies." },
-      { step: 4, title: "Optimization", description: "Continuous testing and refinement of product pages and campaigns." },
-      { step: 5, title: "Scale & Grow", description: "Expanding successful strategies and exploring new opportunities." },
-    ],
-    benefits: [
-      { title: "Increased Sales", description: "Drive more qualified traffic and convert more visitors into customers." },
-      { title: "Higher AOV", description: "Strategies to increase average order value through upselling and cross-selling." },
-      { title: "Customer Retention", description: "Build loyalty and increase repeat purchases." },
-      { title: "Competitive Advantage", description: "Stand out in crowded marketplaces with optimized presence." },
-    ],
-    faqs: [
-      { question: "Which e-commerce platforms do you work with?", answer: "We work with Shopify, WooCommerce, Magento, BigCommerce, and custom e-commerce solutions." },
-      { question: "How do you handle seasonal campaigns?", answer: "We plan ahead for peak seasons with inventory-aware campaigns, special promotions, and scaled advertising budgets." },
-      { question: "Can you help with marketplace selling?", answer: "Yes, we help optimize and advertise on Amazon, eBay, and other marketplaces." },
-    ],
-  },
-
-
-  {
     id: "email",
     icon: Mail,
     title: "Email Marketing",
@@ -529,130 +649,7 @@ export const services: Service[] = [
       { question: "How often should we send emails?", answer: "Frequency depends on your audience and content. We help determine the optimal cadence through testing and analysis." },
       { question: "Can you help grow our email list?", answer: "Yes, we implement lead generation strategies including lead magnets, pop-ups, and landing pages to grow your subscriber base." },
     ],
-  },
-  {
-    id: "marketing",
-    icon: Building,
-    title: "Real Estate Marketing ",
-    shortTitle: "Email",
-    description: "Turn property projects into qualified leads and sales with a marketing system built specifically for real estate developers, land businesses, and property companies.",
-    longDescription: "Email marketing remains one of the most effective digital marketing channels with the highest ROI. Our email marketing services help you build relationships with subscribers, nurture leads through the buying journey, and drive repeat purchases through strategic, personalized email campaigns that deliver the right message at the right time.",
-    heroImage: "/placeholder.svg?height=600&width=800",
-    features: [
-      "Real estate lead generation & buyer qualification ",
-      "Meta & Google Ads for Real Estate ",
-      "Social media marketing for property brands ",
-      "Individual project branding & identity ",
-      "Project launch & pre-booking campaigns ",
-      "NRB (non-resident Bangladeshi) targeting ",
-      "Project landing pages with inquiry & site-visit forms",
-    ],
-    detailedFeatures: [
-      {
-        title: "Email Strategy",
-        description: "Comprehensive email marketing plans aligned with your customer journey.",
-      },
-      {
-        title: "Template Design",
-        description: "Beautiful, mobile-responsive email templates that reflect your brand.",
-      },
-      {
-        title: "Automation Sequences",
-        description: "Welcome series, nurture campaigns, and behavioral triggers.",
-      },
-      {
-        title: "List Management",
-        description: "Segmentation, cleaning, and growth strategies for your email list.",
-      },
-      {
-        title: "Personalization",
-        description: "Dynamic content and personalization to increase engagement.",
-      },
-      {
-        title: "Deliverability Optimization",
-        description: "Ensuring your emails reach the inbox, not the spam folder.",
-      },
-    ],
-    process: [
-      { step: 1, title: "Audit & Strategy", description: "Reviewing current email performance and developing strategy." },
-      { step: 2, title: "List Optimization", description: "Cleaning, segmenting, and organizing your email database." },
-      { step: 3, title: "Template Development", description: "Creating branded, conversion-optimized email templates." },
-      { step: 4, title: "Automation Setup", description: "Building automated sequences for key customer touchpoints." },
-      { step: 5, title: "Optimize & Scale", description: "Testing, analyzing, and improving performance over time." },
-    ],
-    benefits: [
-      { title: "Highest ROI", description: "Email delivers $42 for every $1 spent on average." },
-      { title: "Direct Communication", description: "Reach your audience directly in their inbox." },
-      { title: "Personalization", description: "Deliver tailored messages based on behavior and preferences." },
-      { title: "Automation", description: "Set up once and let automated campaigns work 24/7." },
-    ],
-    faqs: [
-      { question: "What email platform do you work with?", answer: "We work with Mailchimp, Klaviyo, HubSpot, ActiveCampaign, ConvertKit, and other major email platforms." },
-      { question: "How often should we send emails?", answer: "Frequency depends on your audience and content. We help determine the optimal cadence through testing and analysis." },
-      { question: "Can you help grow our email list?", answer: "Yes, we implement lead generation strategies including lead magnets, pop-ups, and landing pages to grow your subscriber base." },
-    ],
-  },
-  {
-    id: "ppc",
-    icon: TrendingUp,
-    title: "Meta Ads Marketing",
-    shortTitle: "MAM",
-    description: "Reach the right audience and turn attention into real results with strategic Meta Ads across Facebook and Instagram. From awareness to conversion, we plan and manage campaigns that are focused on growth, engagement, and consistent ROI.",
-    longDescription: "Pay-per-click advertising delivers immediate visibility and measurable results. Our PPC experts create and manage campaigns across Google Ads, social media platforms, and display networks to drive qualified traffic and conversions. We focus on maximizing ROI through strategic targeting, compelling ad creative, and continuous optimization.",
-    heroImage: "/placeholder.svg?height=600&width=800",
-    features: [
-      "Facebook Ads Management",
-      "Instagram Ads Management",
-      "Lead Generation Campaigns",
-      "Conversion & Sales Campaigns",
-      "Audience Targeting & Retargeting Strategy",
-      "Ad Creative & Copy Development",
-    ],
-    detailedFeatures: [
-      {
-        title: "Google Ads",
-        description: "Search, display, shopping, and YouTube advertising campaigns.",
-      },
-      {
-        title: "Social Ads",
-        description: "Targeted advertising on Facebook, Instagram, LinkedIn, and Twitter.",
-      },
-      {
-        title: "Remarketing",
-        description: "Re-engaging visitors who didn't convert with targeted ads across the web.",
-      },
-      {
-        title: "Landing Page Optimization",
-        description: "Creating high-converting landing pages that maximize ad spend efficiency.",
-      },
-      {
-        title: "Audience Targeting",
-        description: "Advanced targeting using demographics, interests, behaviors, and custom audiences.",
-      },
-      {
-        title: "Performance Analytics",
-        description: "Detailed tracking and reporting with clear ROI visibility.",
-      },
-    ],
-    process: [
-      { step: 1, title: "Account Audit", description: "Analyzing existing campaigns and identifying opportunities." },
-      { step: 2, title: "Strategy Development", description: "Creating a PPC strategy aligned with your goals and budget." },
-      { step: 3, title: "Campaign Setup", description: "Building campaigns with proper structure, targeting, and creatives." },
-      { step: 4, title: "Launch & Monitor", description: "Going live and closely monitoring performance." },
-      { step: 5, title: "Optimize & Scale", description: "Continuous optimization and scaling successful campaigns." },
-    ],
-    benefits: [
-      { title: "Immediate Results", description: "Start driving traffic and leads as soon as campaigns go live." },
-      { title: "Precise Targeting", description: "Reach exactly the audience most likely to convert." },
-      { title: "Measurable ROI", description: "Track every click, conversion, and dollar spent." },
-      { title: "Budget Control", description: "Complete control over spending with flexible budgets." },
-    ],
-    faqs: [
-      { question: "What's the minimum budget for PPC?", answer: "We recommend a minimum of $1,000/month in ad spend for meaningful results, plus management fees. Optimal budgets vary by industry and goals." },
-      { question: "How quickly will I see results?", answer: "You can see traffic immediately, but campaigns typically need 2-4 weeks of data before optimization and 2-3 months to reach optimal performance." },
-      { question: "Do you manage social media ads?", answer: "Yes, we manage advertising across all major social platforms including Facebook, Instagram, LinkedIn, Twitter, and TikTok." },
-    ],
-  },
+  }
 ]
 
 export function getServiceById(id: string): Service | undefined {
