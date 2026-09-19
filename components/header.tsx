@@ -22,7 +22,7 @@ export function Header() {
   const isActive = (href: string) => {
     if (href === "/") return pathname === "/"
     return pathname.startsWith(href)
-  } 
+  }
 
   return (
     <>
@@ -34,10 +34,10 @@ export function Header() {
               <Image
                 src="/ED-Logo.png"
                 alt="Exista Digital Logo"
-                width={130}
+                width={100}
                 height={80}
                 priority
-                className="inline-block w-auto h-auto py-2"
+                className="inline-block vw-60 h-auto py-2"
               />
             </Link>
           </div>
@@ -48,11 +48,10 @@ export function Header() {
               <Link
                 key={item.name}
                 href={item.href}
-                className={`relative px-4 py-2 text-sm font-medium rounded-full transition-all duration-200 ${
-                  isActive(item.href)
-                    ? "text-primary bg-primary/10"
-                    : "text-muted-foreground hover:text-foreground hover:bg-secondary"
-                }`}
+                className={`relative px-4 py-2 text-sm font-medium rounded-full transition-all duration-200 ${isActive(item.href)
+                  ? "text-primary bg-primary/10"
+                  : "text-muted-foreground hover:text-foreground hover:bg-secondary"
+                  }`}
               >
                 {item.name}
                 {isActive(item.href) && (
@@ -110,7 +109,7 @@ export function Header() {
                   alt="Exista Digital Logo"
                   width={120}
                   height={64}
-                  className="inline-block w-auto h-auto"
+                  className="inline-block"
                 />
               </Link>
               <button
@@ -132,19 +131,17 @@ export function Header() {
                   onClick={() => setMobileMenuOpen(false)}
                   style={{ animationDelay: `${i * 40 + 60}ms` }}
                   className={`group flex items-center justify-between rounded-xl px-4 py-3 text-base font-medium transition-all duration-150
-                    ${
-                      isActive(item.href)
-                        ? "bg-primary/10 text-primary"
-                        : "text-foreground hover:bg-secondary"
+                    ${isActive(item.href)
+                      ? "bg-primary/10 text-primary"
+                      : "text-foreground hover:bg-secondary"
                     }`}
                 >
                   <span>{item.name}</span>
                   <ArrowRight
-                    className={`h-4 w-4 transition-transform duration-150 ${
-                      isActive(item.href)
-                        ? "text-primary opacity-100"
-                        : "opacity-0 group-hover:opacity-50 group-hover:translate-x-0.5"
-                    }`}
+                    className={`h-4 w-4 transition-transform duration-150 ${isActive(item.href)
+                      ? "text-primary opacity-100"
+                      : "opacity-0 group-hover:opacity-50 group-hover:translate-x-0.5"
+                      }`}
                   />
                 </Link>
               ))}
