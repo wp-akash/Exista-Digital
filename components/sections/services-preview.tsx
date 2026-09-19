@@ -3,7 +3,7 @@
 import Link from "next/link"
 import { motion } from "framer-motion"
 import { Button } from "@/components/ui/button"
-import { ArrowRight, Globe, Search, Share2, FileText, ShoppingCart, PenTool, Megaphone } from "lucide-react"
+import { ArrowRight, Globe, Search, Share2, FileText, ShoppingCart, PenTool, Megaphone, Building } from "lucide-react"
 
 const services = [
   {
@@ -24,7 +24,6 @@ const services = [
     description: "Maximize your ROI with targeted Google Ads campaigns that drive traffic and conversions.",
     features: ["Search Ads Management", "Display Ads Management", "Video Ads Management", "Shopping Ads Management", "Keyword & Audience Strategy", "Ad Copy & Creative Development"],
   },
-
   {
     icon: Share2,
     title: "Social Media Marketing",
@@ -32,10 +31,10 @@ const services = [
     features: ["Content Strategy", "Community Management", "Paid Ads", "Analytics"],
   },
   {
-    icon: FileText,
-    title: "Content Marketing",
-    description: "Create compelling content that attracts and converts your target audience.",
-    features: ["Blog Posts", "Copywriting", "Video Content", "Infographics"],
+    icon: Building,
+    title: "Real Estate Marketing",
+    description: "Turn property projects into qualified leads and sales with a marketing system built specifically for real estate developers.",
+    features: ["Lead Generation", "Project Branding", "Social Media", "Landing Pages"],
   },
   {
     icon: ShoppingCart,
@@ -43,7 +42,6 @@ const services = [
     description: "Drive sales and growth for your online store with proven strategies.",
     features: ["Product SEO", "PPC Campaigns", "Email Marketing", "CRO"],
   },
-
 ]
 
 export function ServicesPreview() {

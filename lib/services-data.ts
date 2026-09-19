@@ -94,67 +94,7 @@ export const services: Service[] = [
       { question: "Can you rebrand our existing business?", answer: "Yes, we specialize in brand refreshes and complete rebrands, carefully evolving your identity while maintaining brand equity." },
     ],
   },
-  {
-    id: "ppc",
-    icon: TrendingUp,
-    title: "Meta Ads Marketing",
-    shortTitle: "MAM",
-    description: "Reach the right audience and turn attention into real results with strategic Meta Ads across Facebook and Instagram. From awareness to conversion, we plan and manage campaigns that are focused on growth, engagement, and consistent ROI.",
-    longDescription: "Pay-per-click advertising delivers immediate visibility and measurable results. Our PPC experts create and manage campaigns across Google Ads, social media platforms, and display networks to drive qualified traffic and conversions. We focus on maximizing ROI through strategic targeting, compelling ad creative, and continuous optimization.",
-    heroImage: "/placeholder.svg?height=600&width=800",
-    features: [
-      "Facebook Ads Management",
-      "Instagram Ads Management",
-      "Lead Generation Campaigns",
-      "Conversion & Sales Campaigns",
-      "Audience Targeting & Retargeting Strategy",
-      "Ad Creative & Copy Development",
-    ],
-    detailedFeatures: [
-      {
-        title: "Google Ads",
-        description: "Search, display, shopping, and YouTube advertising campaigns.",
-      },
-      {
-        title: "Social Ads",
-        description: "Targeted advertising on Facebook, Instagram, LinkedIn, and Twitter.",
-      },
-      {
-        title: "Remarketing",
-        description: "Re-engaging visitors who didn't convert with targeted ads across the web.",
-      },
-      {
-        title: "Landing Page Optimization",
-        description: "Creating high-converting landing pages that maximize ad spend efficiency.",
-      },
-      {
-        title: "Audience Targeting",
-        description: "Advanced targeting using demographics, interests, behaviors, and custom audiences.",
-      },
-      {
-        title: "Performance Analytics",
-        description: "Detailed tracking and reporting with clear ROI visibility.",
-      },
-    ],
-    process: [
-      { step: 1, title: "Account Audit", description: "Analyzing existing campaigns and identifying opportunities." },
-      { step: 2, title: "Strategy Development", description: "Creating a PPC strategy aligned with your goals and budget." },
-      { step: 3, title: "Campaign Setup", description: "Building campaigns with proper structure, targeting, and creatives." },
-      { step: 4, title: "Launch & Monitor", description: "Going live and closely monitoring performance." },
-      { step: 5, title: "Optimize & Scale", description: "Continuous optimization and scaling successful campaigns." },
-    ],
-    benefits: [
-      { title: "Immediate Results", description: "Start driving traffic and leads as soon as campaigns go live." },
-      { title: "Precise Targeting", description: "Reach exactly the audience most likely to convert." },
-      { title: "Measurable ROI", description: "Track every click, conversion, and dollar spent." },
-      { title: "Budget Control", description: "Complete control over spending with flexible budgets." },
-    ],
-    faqs: [
-      { question: "What's the minimum budget for PPC?", answer: "We recommend a minimum of $1,000/month in ad spend for meaningful results, plus management fees. Optimal budgets vary by industry and goals." },
-      { question: "How quickly will I see results?", answer: "You can see traffic immediately, but campaigns typically need 2-4 weeks of data before optimization and 2-3 months to reach optimal performance." },
-      { question: "Do you manage social media ads?", answer: "Yes, we manage advertising across all major social platforms including Facebook, Instagram, LinkedIn, Twitter, and TikTok." },
-    ],
-  },
+
   {
     id: "Google-Ads-Marketing",
     icon: Globe,
@@ -650,6 +590,67 @@ export const services: Service[] = [
       { question: "What email platform do you work with?", answer: "We work with Mailchimp, Klaviyo, HubSpot, ActiveCampaign, ConvertKit, and other major email platforms." },
       { question: "How often should we send emails?", answer: "Frequency depends on your audience and content. We help determine the optimal cadence through testing and analysis." },
       { question: "Can you help grow our email list?", answer: "Yes, we implement lead generation strategies including lead magnets, pop-ups, and landing pages to grow your subscriber base." },
+    ],
+  },
+  {
+    id: "ppc",
+    icon: TrendingUp,
+    title: "Meta Ads Marketing",
+    shortTitle: "MAM",
+    description: "Reach the right audience and turn attention into real results with strategic Meta Ads across Facebook and Instagram. From awareness to conversion, we plan and manage campaigns that are focused on growth, engagement, and consistent ROI.",
+    longDescription: "Pay-per-click advertising delivers immediate visibility and measurable results. Our PPC experts create and manage campaigns across Google Ads, social media platforms, and display networks to drive qualified traffic and conversions. We focus on maximizing ROI through strategic targeting, compelling ad creative, and continuous optimization.",
+    heroImage: "/placeholder.svg?height=600&width=800",
+    features: [
+      "Facebook Ads Management",
+      "Instagram Ads Management",
+      "Lead Generation Campaigns",
+      "Conversion & Sales Campaigns",
+      "Audience Targeting & Retargeting Strategy",
+      "Ad Creative & Copy Development",
+    ],
+    detailedFeatures: [
+      {
+        title: "Google Ads",
+        description: "Search, display, shopping, and YouTube advertising campaigns.",
+      },
+      {
+        title: "Social Ads",
+        description: "Targeted advertising on Facebook, Instagram, LinkedIn, and Twitter.",
+      },
+      {
+        title: "Remarketing",
+        description: "Re-engaging visitors who didn't convert with targeted ads across the web.",
+      },
+      {
+        title: "Landing Page Optimization",
+        description: "Creating high-converting landing pages that maximize ad spend efficiency.",
+      },
+      {
+        title: "Audience Targeting",
+        description: "Advanced targeting using demographics, interests, behaviors, and custom audiences.",
+      },
+      {
+        title: "Performance Analytics",
+        description: "Detailed tracking and reporting with clear ROI visibility.",
+      },
+    ],
+    process: [
+      { step: 1, title: "Account Audit", description: "Analyzing existing campaigns and identifying opportunities." },
+      { step: 2, title: "Strategy Development", description: "Creating a PPC strategy aligned with your goals and budget." },
+      { step: 3, title: "Campaign Setup", description: "Building campaigns with proper structure, targeting, and creatives." },
+      { step: 4, title: "Launch & Monitor", description: "Going live and closely monitoring performance." },
+      { step: 5, title: "Optimize & Scale", description: "Continuous optimization and scaling successful campaigns." },
+    ],
+    benefits: [
+      { title: "Immediate Results", description: "Start driving traffic and leads as soon as campaigns go live." },
+      { title: "Precise Targeting", description: "Reach exactly the audience most likely to convert." },
+      { title: "Measurable ROI", description: "Track every click, conversion, and dollar spent." },
+      { title: "Budget Control", description: "Complete control over spending with flexible budgets." },
+    ],
+    faqs: [
+      { question: "What's the minimum budget for PPC?", answer: "We recommend a minimum of $1,000/month in ad spend for meaningful results, plus management fees. Optimal budgets vary by industry and goals." },
+      { question: "How quickly will I see results?", answer: "You can see traffic immediately, but campaigns typically need 2-4 weeks of data before optimization and 2-3 months to reach optimal performance." },
+      { question: "Do you manage social media ads?", answer: "Yes, we manage advertising across all major social platforms including Facebook, Instagram, LinkedIn, Twitter, and TikTok." },
     ],
   },
 ]
