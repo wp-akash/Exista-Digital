@@ -10,6 +10,21 @@ const clients = [
   { name: "Daily Shopping", logo: "/logo/ds-logo.png" },
   { name: "Anzara", logo: "/logo/anzara.png" },
   { name: "The ICT Hub", logo: "/logo/The-ICT-hub-logo.png" },
+  { name: "Cotton Club", logo: "/logo/cottonclubiconlogo.png" },
+  { name: "Khabar Dabar Catering", logo: "/logo/KDC-Logo.png" },
+  { name: "Manzar Properties Ltd", logo: "/logo/manzar.png" },
+  { name: "Panshi Hotel & Resort", logo: "/logo/panshiresort.png" },
+  { name: "Rong Roop", logo: "/logo/rongroop.png" },
+  { name: "Unicert Global", logo: "/logo/unicertglobal.png" },
+  { name: "ZSK Solution", logo: "/logo/zsksolution.png" },
+  { name: "J & H Holdings Ltd.", logo: "/logo/24.jandhholdings-limited-logo.png" },
+  { name: "Aran Properties", logo: "/logo/25.Aran-Properties-logo.jpg" },
+  { name: "Aesthetic Events", logo: "/logo/aesthetic_events.jpg" },
+  { name: "BD Patient Care", logo: "/logo/bd_patientcare.jpg" },
+  { name: "CDB Contracting LLC", logo: "/logo/cdbblack.png" },
+  { name: "Jameela Homes Spa FZE", logo: "/logo/jameela.png" },
+  { name: "Moonflower Tailoring", logo: "/logo/moonflowertailoring.png" },
+  { name: "Splash Salon", logo: "/logo/splash-men-salon-logo.jpeg" },
 ]
 
 export function PortfolioClients() {
